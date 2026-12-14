@@ -20,8 +20,8 @@ uv run linkml-validate -s src/fix_protocol/schema/fix_protocol.yaml -C FixReposi
 | --- | --- |
 | `repository.yaml` | The edition, its metadata, 5 sections and 34 categories |
 | `datatypes.yaml` | 38 datatypes |
-| `code-sets.yaml` | 694 code sets with 5,745 codes |
-| `fields.yaml` | 6,203 fields |
+| `code-sets.yaml` | 695 code sets with 5,754 codes |
+| `fields.yaml` | 6,205 fields |
 | `components.yaml` | 167 components |
 | `groups.yaml` | 580 repeating groups |
 | `messages.yaml` | 181 messages |

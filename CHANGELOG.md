@@ -6,6 +6,10 @@ The `v0.0.0` tag is a baseline, not a release: it marks where versioning starts 
 
 ## [Unreleased]
 
+### Changed
+
+- **The catalogue holds every element of FIX Latest at extension pack 313 as a record**, `FIX.Latest_EP313` at commit `ed111f1`, which adds two fields, a code set and nine codes.
+
 ### Fixed
 
 - **The shell lint runs the runner image's shellcheck instead of downloading one.**
