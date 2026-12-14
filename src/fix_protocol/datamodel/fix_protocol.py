@@ -59,7 +59,7 @@ from linkml_runtime.linkml_model.types import Boolean, Integer, String, Uriorcur
 from linkml_runtime.utils.metamodelcore import Bool, URIorCURIE
 
 metamodel_version = "1.12.0"
-version = "FIX.Latest_EP312"
+version = "FIX.Latest_EP313"
 
 # Namespaces
 DCTERMS = CurieNamespace('dcterms', 'http://purl.org/dc/terms/')

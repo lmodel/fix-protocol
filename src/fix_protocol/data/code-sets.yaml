@@ -1,13 +1,13 @@
-# FIX Latest at FIX.Latest_EP312: code sets. scripts/fix_latest_to_records.py writes this
+# FIX Latest at FIX.Latest_EP313: code sets. scripts/fix_latest_to_records.py writes this
 # file from upstream/OrchestraFIXLatest.xml, so regenerate it, never edit it.
 #
 # Copyright (c) FIX Protocol Ltd. The file is copied from
-# FIXTradingCommunity/orchestrations at cd24169a2abd8daba7c360987c7a46ca11873a12,
+# FIXTradingCommunity/orchestrations at ed111f1bd84bb4e7209e52f939aefe83b86cbc7f,
 # which is licensed under the Apache License, Version 2.0. This file restates its
 # names, numbers and codes as records and leaves its descriptive text out, as
 # NOTICE says.
 repository_name: FIX.Latest
-repository_version: FIX.Latest_EP312
+repository_version: FIX.Latest_EP313
 fix_code_sets:
   - id: fix_code_set:4
     name: AdvSideCodeSet
@@ -3034,25 +3034,25 @@ fix_code_sets:
       - id: fix_code:103018
         name: InvalidPriceIncrement
         code_value: '18'
-        sort_order: 18
+        sort_order: 17
         added_in: FIX.4.4
         added_in_ep: 6
       - id: fix_code:103019
         name: ReferencePriceNotAvailable
         code_value: '19'
-        sort_order: 19
+        sort_order: 18
         added_in: FIX.5.0SP2
         added_in_ep: 134
       - id: fix_code:103020
         name: NotionalValueExceedsThreshold
         code_value: '20'
-        sort_order: 20
+        sort_order: 19
         added_in: FIX.5.0SP2
         added_in_ep: 134
       - id: fix_code:103021
         name: AlgorithmRiskThresholdBreached
         code_value: '21'
-        sort_order: 21
+        sort_order: 20
         added_in: FIX.5.0SP2
         added_in_ep: 149
         updated_in: FIX.Latest
@@ -3060,25 +3060,25 @@ fix_code_sets:
       - id: fix_code:103022
         name: ShortSellNotPermitted
         code_value: '22'
-        sort_order: 22
+        sort_order: 21
         added_in: FIX.5.0SP2
         added_in_ep: 164
       - id: fix_code:103023
         name: ShortSellSecurityPreBorrowRestriction
         code_value: '23'
-        sort_order: 23
+        sort_order: 22
         added_in: FIX.5.0SP2
         added_in_ep: 164
       - id: fix_code:103024
         name: ShortSellAccountPreBorrowRestriction
         code_value: '24'
-        sort_order: 24
+        sort_order: 23
         added_in: FIX.5.0SP2
         added_in_ep: 164
       - id: fix_code:103025
         name: InsufficientCreditLimit
         code_value: '25'
-        sort_order: 25
+        sort_order: 24
         added_in: FIX.5.0SP2
         added_in_ep: 171
         updated_in: FIX.Latest
@@ -3086,55 +3086,61 @@ fix_code_sets:
       - id: fix_code:103026
         name: ExceededClipSizeLimit
         code_value: '26'
-        sort_order: 26
+        sort_order: 25
         added_in: FIX.5.0SP2
         added_in_ep: 171
       - id: fix_code:103027
         name: ExceededMaxNotionalOrderAmt
         code_value: '27'
-        sort_order: 27
+        sort_order: 26
         added_in: FIX.5.0SP2
         added_in_ep: 171
       - id: fix_code:103028
         name: ExceededDV01PV01Limit
         code_value: '28'
-        sort_order: 28
+        sort_order: 27
         added_in: FIX.5.0SP2
         added_in_ep: 171
       - id: fix_code:103029
         name: ExceededCS01Limit
         code_value: '29'
-        sort_order: 29
+        sort_order: 28
         added_in: FIX.5.0SP2
         added_in_ep: 171
       - id: fix_code:103030
         name: LastLook
         code_value: '30'
-        sort_order: 30
+        sort_order: 29
         added_in: FIX.Latest
         added_in_ep: 290
       - id: fix_code:103031
         name: LastLookLatency
         code_value: '31'
-        sort_order: 31
+        sort_order: 30
         added_in: FIX.Latest
         added_in_ep: 290
       - id: fix_code:103032
         name: UnavailablePriceLiquidity
         code_value: '32'
-        sort_order: 32
+        sort_order: 31
         added_in: FIX.Latest
         added_in_ep: 290
       - id: fix_code:103033
         name: InvalidMissingEntitlements
         code_value: '33'
-        sort_order: 33
+        sort_order: 32
         added_in: FIX.Latest
         added_in_ep: 290
+      - id: fix_code:103035
+        name: MinMaxSizeExceeded
+        code_value: '34'
+        sort_order: 33
+        added_in: FIX.Latest
+        added_in_ep: 313
       - id: fix_code:103034
         name: Other
         code_value: '99'
-        sort_order: 99
+        sort_order: 34
         added_in: FIX.4.4
         updated_in: FIX.Latest
         updated_in_ep: 290
@@ -11089,6 +11095,12 @@ fix_code_sets:
         sort_order: 128
         added_in: FIX.Latest
         added_in_ep: 303
+      - id: fix_code:452130
+        name: Underwriter
+        code_value: '132'
+        sort_order: 129
+        added_in: FIX.Latest
+        added_in_ep: 313
   - id: fix_code_set:460
     name: ProductCodeSet
     code_set_datatype: fix_datatype:int
@@ -16579,6 +16591,12 @@ fix_code_sets:
         sort_order: 88
         added_in: FIX.Latest
         added_in_ep: 303
+      - id: fix_code:803090
+        name: ApprovalStatus
+        code_value: '90'
+        sort_order: 89
+        added_in: FIX.Latest
+        added_in_ep: 313
   - id: fix_code_set:808
     name: AllocIntermedReqTypeCodeSet
     code_set_datatype: fix_datatype:int
@@ -39172,3 +39190,45 @@ fix_code_sets:
         sort_order: 2
         added_in: FIX.Latest
         added_in_ep: 305
+  - id: fix_code_set:3168
+    name: OrderSubStatusCodeSet
+    code_set_datatype: fix_datatype:int
+    added_in: FIX.Latest
+    added_in_ep: 313
+    fix_codes:
+      - id: fix_code:3168001
+        name: PendingApproval
+        code_value: '0'
+        sort_order: 0
+        added_in: FIX.Latest
+        added_in_ep: 313
+      - id: fix_code:3168002
+        name: Approved
+        code_value: '1'
+        sort_order: 1
+        added_in: FIX.Latest
+        added_in_ep: 313
+      - id: fix_code:3168003
+        name: PreliminaryPrice
+        code_value: '2'
+        sort_order: 2
+        added_in: FIX.Latest
+        added_in_ep: 313
+      - id: fix_code:3168004
+        name: CalculatedPreliminaryPrice
+        code_value: '3'
+        sort_order: 3
+        added_in: FIX.Latest
+        added_in_ep: 313
+      - id: fix_code:3168005
+        name: CalculatedFinalPrice
+        code_value: '4'
+        sort_order: 4
+        added_in: FIX.Latest
+        added_in_ep: 313
+      - id: fix_code:3168006
+        name: CalculatedFinalPriceorrectedNAV
+        code_value: '5'
+        sort_order: 5
+        added_in: FIX.Latest
+        added_in_ep: 313

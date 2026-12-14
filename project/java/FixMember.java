@@ -1,7 +1,7 @@
 package example;
 
 /* metamodel_version: 1.12.0 */
-/* version: FIX.Latest_EP312 */
+/* version: FIX.Latest_EP313 */
 import java.net.URI;
 import java.time.LocalDate;
 import java.time.LocalTime;

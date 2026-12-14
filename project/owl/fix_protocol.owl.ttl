@@ -16,17 +16,17 @@ xsd:integer a rdfs:Datatype ;
 xsd:string a rdfs:Datatype ;
 	owl:equivalentClass _:c14n363 , _:c14n365 .
 <https://w3id.org/lmodel/fix-protocol.owl.ttl> dcterms:license "Apache-2.0" ;
-	dcterms:source <https://github.com/FIXTradingCommunity/orchestrations/blob/cd24169a2abd8daba7c360987c7a46ca11873a12/FIX%20Standard/OrchestraFIXLatest.xml> ;
+	dcterms:source <https://github.com/FIXTradingCommunity/orchestrations/blob/ed111f1bd84bb4e7209e52f939aefe83b86cbc7f/FIX%20Standard/OrchestraFIXLatest.xml> ;
 	dcterms:title "FIX Latest" ;
-	pav:version "FIX.Latest_EP312" ;
+	pav:version "FIX.Latest_EP313" ;
 	<http://schema.org/keywords> "FIX Latest" , "FIX" , "Orchestra" , "financial messaging" , "trading" ;
 	a owl:Ontology ;
 	rdfs:label "fix_protocol" ;
 	rdfs:seeAlso <https://github.com/FIXTradingCommunity/orchestrations> , <https://lmodel.github.io/fix-protocol> ;
 	skos:definition "A LinkML model of FIX Latest, the application layer of the Financial Information eXchange (FIX) protocol that the FIX Trading Community maintains. It holds every section, category, datatype, code set, field, component, repeating group and message of FIX Latest as a record, with the version and extension pack that added and last changed each one. The records keep FIX's names, numbers and codes and none of its descriptive text." ;
 	skos:note "The version is the extension pack the catalogue renders. upstream/ holds FIX Latest's Orchestra file unchanged, scripts/fix_latest_to_records.py writes the catalogue from it, and scripts/check_upstream_release.py reports when FIX publishes another." ;
-	fix_protocol:upstream_commit "cd24169a2abd8daba7c360987c7a46ca11873a12" ;
-	fix_protocol:upstream_created "2026-09-08" ;
+	fix_protocol:upstream_commit "ed111f1bd84bb4e7209e52f939aefe83b86cbc7f" ;
+	fix_protocol:upstream_created "2026-11-06" ;
 	fix_protocol:upstream_license "Apache-2.0" ;
 	fix_protocol:upstream_repository "https://github.com/FIXTradingCommunity/orchestrations" .
 fix_protocol:FixCategory dcterms:title "Category" ;

@@ -1,13 +1,13 @@
-# FIX Latest at FIX.Latest_EP312: messages. scripts/fix_latest_to_records.py writes this
+# FIX Latest at FIX.Latest_EP313: messages. scripts/fix_latest_to_records.py writes this
 # file from upstream/OrchestraFIXLatest.xml, so regenerate it, never edit it.
 #
 # Copyright (c) FIX Protocol Ltd. The file is copied from
-# FIXTradingCommunity/orchestrations at cd24169a2abd8daba7c360987c7a46ca11873a12,
+# FIXTradingCommunity/orchestrations at ed111f1bd84bb4e7209e52f939aefe83b86cbc7f,
 # which is licensed under the Apache License, Version 2.0. This file restates its
 # names, numbers and codes as records and leaves its descriptive text out, as
 # NOTICE says.
 repository_name: FIX.Latest
-repository_version: FIX.Latest_EP312
+repository_version: FIX.Latest_EP313
 fix_messages:
   - id: fix_message:1
     name: Heartbeat
@@ -444,6 +444,9 @@ fix_messages:
       - member_field: fix_field:39
         presence: required
         added_in: FIX.2.7
+      - member_field: fix_field:3168
+        added_in: FIX.Latest
+        added_in_ep: 313
       - member_field: fix_field:636
         added_in: FIX.4.3
       - member_field: fix_field:2838
