@@ -9,10 +9,10 @@ this project, and its use implies no endorsement by any of them.
 FIX Latest
 ----------
 
-upstream/OrchestraFIXLatest.xml is FIX Latest at extension pack 312, the
+upstream/OrchestraFIXLatest.xml is FIX Latest at extension pack 313, the
 application layer of the FIX protocol, as the FIX Trading Community publishes
 it in https://github.com/FIXTradingCommunity/orchestrations. It is copied
-unchanged from commit cd24169a2abd8daba7c360987c7a46ca11873a12, and
+unchanged from commit ed111f1bd84bb4e7209e52f939aefe83b86cbc7f, and
 scripts/upstream_pins.tsv pins it by its git object hash. upstream/LICENSE is
 that repository's licence, the Apache License, Version 2.0, whose README
 states:
@@ -32,7 +32,7 @@ everything it derives from the file:
   codes, structure and pedigree as records. Systems that speak FIX must use
   these as FIX writes them.
 - It leaves out the text of every documentation element, FIX's descriptions
-  of its elements, 29,430 in this edition. Nothing generated from the
+  of its elements, 21,623 in this edition. Nothing generated from the
   catalogue carries that text, and tests/test_own_words.py checks it.
 - The schema's titles and descriptions, the docs and the knowledge bundle are
   this project's own words, written from what each element does. The same

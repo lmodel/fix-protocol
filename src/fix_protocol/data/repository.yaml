@@ -1,21 +1,21 @@
-# FIX Latest at FIX.Latest_EP312: repository. scripts/fix_latest_to_records.py writes this
+# FIX Latest at FIX.Latest_EP313: repository. scripts/fix_latest_to_records.py writes this
 # file from upstream/OrchestraFIXLatest.xml, so regenerate it, never edit it.
 #
 # Copyright (c) FIX Protocol Ltd. The file is copied from
-# FIXTradingCommunity/orchestrations at cd24169a2abd8daba7c360987c7a46ca11873a12,
+# FIXTradingCommunity/orchestrations at ed111f1bd84bb4e7209e52f939aefe83b86cbc7f,
 # which is licensed under the Apache License, Version 2.0. This file restates its
 # names, numbers and codes as records and leaves its descriptive text out, as
 # NOTICE says.
 repository_name: FIX.Latest
-repository_version: FIX.Latest_EP312
-metadata_creator: FIX Protocol Ltd.
-metadata_description: FIX Latest as of Extension Pack 312
-metadata_publisher: FIX Protocol Ltd.
+repository_version: FIX.Latest_EP313
+metadata_creator: '[FIX Trading Community](https://fixtrading.org/who-we-are/)'
+metadata_description: FIX Latest as of Extension Pack 313
+metadata_publisher: '[FIX Protocol Ltd.](https://fixtrading.org/contact-us/)'
 metadata_title: OrchestraFIXLatest
 metadata_rights: Copyright (c) FIX Protocol Ltd. All Rights Reserved.
 metadata_format: application/xml
-metadata_conforms_to: Orchestra v1.0
-metadata_created: '2026-09-08'
+metadata_conforms_to: '[Orchestra v1.0](https://fixtrading.org/standards/orchestra/)'
+metadata_created: '2026-11-06'
 metadata_source: Orchid
 fix_sections:
   - id: fix_section:Session

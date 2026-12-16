@@ -18,7 +18,7 @@
 	linkml:definition_uri "https://w3id.org/lmodel/fix-protocol/FixCategory"^^xsd:anyURI ;
 	linkml:description "A group of messages within a section. Three categories belong to no section, and hold the shared components and the fields instead." ;
 	linkml:is_a <https://w3id.org/lmodel/fix-protocol/FixElement> ;
-	linkml:slot_usage _:c14n30 ;
+	linkml:slot_usage _:c14n31 ;
 	linkml:slots <https://w3id.org/lmodel/fix-protocol/FixCategory_id> , <https://w3id.org/lmodel/fix-protocol/added_in> , <https://w3id.org/lmodel/fix-protocol/added_in_ep> , <https://w3id.org/lmodel/fix-protocol/deprecated_in> , <https://w3id.org/lmodel/fix-protocol/deprecated_in_ep> , <https://w3id.org/lmodel/fix-protocol/fixCategory__category_kind> , <https://w3id.org/lmodel/fix-protocol/fixCategory__include_file> , <https://w3id.org/lmodel/fix-protocol/fixml_file_name> , <https://w3id.org/lmodel/fix-protocol/fixml_not_required> , <https://w3id.org/lmodel/fix-protocol/in_section> , <https://w3id.org/lmodel/fix-protocol/name> , <https://w3id.org/lmodel/fix-protocol/updated_in> , <https://w3id.org/lmodel/fix-protocol/updated_in_ep> .
 <https://w3id.org/lmodel/fix-protocol/FixCategoryKind> dcterms:title "Category Kind" ;
 	skos:inScheme "https://w3id.org/lmodel/fix-protocol/schema/fix_protocol_core"^^xsd:anyURI ;
@@ -62,7 +62,7 @@
 	linkml:definition_uri "https://w3id.org/lmodel/fix-protocol/FixCodeSet"^^xsd:anyURI ;
 	linkml:description "A list of the values a field may take, each a code with a name, such as the sides of an order." ;
 	linkml:is_a <https://w3id.org/lmodel/fix-protocol/FixElement> ;
-	linkml:slot_usage _:c14n24 ;
+	linkml:slot_usage _:c14n25 ;
 	linkml:slots <https://w3id.org/lmodel/fix-protocol/FixCodeSet_id> , <https://w3id.org/lmodel/fix-protocol/added_in> , <https://w3id.org/lmodel/fix-protocol/added_in_ep> , <https://w3id.org/lmodel/fix-protocol/deprecated_in> , <https://w3id.org/lmodel/fix-protocol/deprecated_in_ep> , <https://w3id.org/lmodel/fix-protocol/fixCodeSet__code_set_datatype> , <https://w3id.org/lmodel/fix-protocol/fixCodeSet__fix_codes> , <https://w3id.org/lmodel/fix-protocol/name> , <https://w3id.org/lmodel/fix-protocol/updated_in> , <https://w3id.org/lmodel/fix-protocol/updated_in_ep> .
 <https://w3id.org/lmodel/fix-protocol/FixCodeSet_id> dcterms:title "Identifier" ;
 	a linkml:SlotDefinition ;
@@ -106,7 +106,7 @@
 	linkml:definition_uri "https://w3id.org/lmodel/fix-protocol/FixComponent"^^xsd:anyURI ;
 	linkml:description "A named block of fields, components and groups that messages share, such as Instrument." ;
 	linkml:is_a <https://w3id.org/lmodel/fix-protocol/FixElement> ;
-	linkml:slot_usage _:c14n28 ;
+	linkml:slot_usage _:c14n29 ;
 	linkml:slots <https://w3id.org/lmodel/fix-protocol/FixComponent_id> , <https://w3id.org/lmodel/fix-protocol/abbr_name> , <https://w3id.org/lmodel/fix-protocol/added_in> , <https://w3id.org/lmodel/fix-protocol/added_in_ep> , <https://w3id.org/lmodel/fix-protocol/deprecated_in> , <https://w3id.org/lmodel/fix-protocol/deprecated_in_ep> , <https://w3id.org/lmodel/fix-protocol/fix_members> , <https://w3id.org/lmodel/fix-protocol/fixml_not_required> , <https://w3id.org/lmodel/fix-protocol/in_category> , <https://w3id.org/lmodel/fix-protocol/name> , <https://w3id.org/lmodel/fix-protocol/updated_in> , <https://w3id.org/lmodel/fix-protocol/updated_in_ep> .
 <https://w3id.org/lmodel/fix-protocol/FixComponent_id> dcterms:title "Identifier" ;
 	a linkml:SlotDefinition ;
@@ -161,7 +161,7 @@
 	linkml:definition_uri "https://w3id.org/lmodel/fix-protocol/FixElement"^^xsd:anyURI ;
 	linkml:description "An element of FIX Latest with an identifier and a name of its own." ;
 	linkml:mixins <https://w3id.org/lmodel/fix-protocol/FixPedigreeMixin> ;
-	linkml:slot_usage _:c14n31 ;
+	linkml:slot_usage _:c14n32 ;
 	linkml:slots <https://w3id.org/lmodel/fix-protocol/added_in> , <https://w3id.org/lmodel/fix-protocol/added_in_ep> , <https://w3id.org/lmodel/fix-protocol/deprecated_in> , <https://w3id.org/lmodel/fix-protocol/deprecated_in_ep> , <https://w3id.org/lmodel/fix-protocol/id> , <https://w3id.org/lmodel/fix-protocol/name> , <https://w3id.org/lmodel/fix-protocol/updated_in> , <https://w3id.org/lmodel/fix-protocol/updated_in_ep> .
 <https://w3id.org/lmodel/fix-protocol/FixField> dcterms:title "Field" ;
 	a linkml:ClassDefinition ;
@@ -254,7 +254,7 @@
 	linkml:class_uri "https://w3id.org/lmodel/fix-protocol/FixMappedDatatype"^^xsd:anyURI ;
 	linkml:definition_uri "https://w3id.org/lmodel/fix-protocol/FixMappedDatatype"^^xsd:anyURI ;
 	linkml:description "The type of another standard that a FIX datatype takes, such as xs:decimal in XML Schema." ;
-	linkml:slot_usage _:c14n15 ;
+	linkml:slot_usage _:c14n14 ;
 	linkml:slots <https://w3id.org/lmodel/fix-protocol/fixMappedDatatype__mapped_base> , <https://w3id.org/lmodel/fix-protocol/fixMappedDatatype__mapped_builtin> , <https://w3id.org/lmodel/fix-protocol/fixMappedDatatype__mapped_min_inclusive> , <https://w3id.org/lmodel/fix-protocol/fixMappedDatatype__mapped_pattern> , <https://w3id.org/lmodel/fix-protocol/fixMappedDatatype__mapped_standard> .
 <https://w3id.org/lmodel/fix-protocol/FixMember> dcterms:title "Member" ;
 	a linkml:ClassDefinition ;
@@ -267,7 +267,7 @@
 	linkml:description "One field, component or group in a message, component or group, and whether it must be there." ;
 	linkml:exactly_one_of _:c14n34 , _:c14n35 , _:c14n36 ;
 	linkml:mixins <https://w3id.org/lmodel/fix-protocol/FixPedigreeMixin> ;
-	linkml:slot_usage _:c14n11 ;
+	linkml:slot_usage _:c14n10 ;
 	linkml:slots <https://w3id.org/lmodel/fix-protocol/added_in> , <https://w3id.org/lmodel/fix-protocol/added_in_ep> , <https://w3id.org/lmodel/fix-protocol/deprecated_in> , <https://w3id.org/lmodel/fix-protocol/deprecated_in_ep> , <https://w3id.org/lmodel/fix-protocol/fixMember__fixml_inlined> , <https://w3id.org/lmodel/fix-protocol/fixMember__member_component> , <https://w3id.org/lmodel/fix-protocol/fixMember__member_field> , <https://w3id.org/lmodel/fix-protocol/fixMember__member_group> , <https://w3id.org/lmodel/fix-protocol/fixMember__presence> , <https://w3id.org/lmodel/fix-protocol/updated_in> , <https://w3id.org/lmodel/fix-protocol/updated_in_ep> .
 <https://w3id.org/lmodel/fix-protocol/FixMessage> dcterms:title "Message" ;
 	a linkml:ClassDefinition ;
@@ -278,7 +278,7 @@
 	linkml:definition_uri "https://w3id.org/lmodel/fix-protocol/FixMessage"^^xsd:anyURI ;
 	linkml:description "A FIX message, known by its MsgType, such as D for NewOrderSingle, with its members in order." ;
 	linkml:is_a <https://w3id.org/lmodel/fix-protocol/FixElement> ;
-	linkml:slot_usage _:c14n10 ;
+	linkml:slot_usage _:c14n9 ;
 	linkml:slots <https://w3id.org/lmodel/fix-protocol/FixMessage_fix_members> , <https://w3id.org/lmodel/fix-protocol/FixMessage_id> , <https://w3id.org/lmodel/fix-protocol/abbr_name> , <https://w3id.org/lmodel/fix-protocol/added_in> , <https://w3id.org/lmodel/fix-protocol/added_in_ep> , <https://w3id.org/lmodel/fix-protocol/deprecated_in> , <https://w3id.org/lmodel/fix-protocol/deprecated_in_ep> , <https://w3id.org/lmodel/fix-protocol/fixMessage__msg_type> , <https://w3id.org/lmodel/fix-protocol/fixml_not_required> , <https://w3id.org/lmodel/fix-protocol/in_category> , <https://w3id.org/lmodel/fix-protocol/name> , <https://w3id.org/lmodel/fix-protocol/updated_in> , <https://w3id.org/lmodel/fix-protocol/updated_in_ep> .
 <https://w3id.org/lmodel/fix-protocol/FixMessage_fix_members> dcterms:title "Members" ;
 	a linkml:SlotDefinition ;
@@ -336,7 +336,7 @@
 	linkml:definition_uri "https://w3id.org/lmodel/fix-protocol/FixPedigreeMixin"^^xsd:anyURI ;
 	linkml:description "When FIX added, last changed and deprecated an element, by version and extension pack." ;
 	linkml:mixin true ;
-	linkml:slot_usage _:c14n29 ;
+	linkml:slot_usage _:c14n30 ;
 	linkml:slots <https://w3id.org/lmodel/fix-protocol/added_in> , <https://w3id.org/lmodel/fix-protocol/added_in_ep> , <https://w3id.org/lmodel/fix-protocol/deprecated_in> , <https://w3id.org/lmodel/fix-protocol/deprecated_in_ep> , <https://w3id.org/lmodel/fix-protocol/updated_in> , <https://w3id.org/lmodel/fix-protocol/updated_in_ep> .
 <https://w3id.org/lmodel/fix-protocol/FixPresence> dcterms:title "Presence" ;
 	skos:inScheme "https://w3id.org/lmodel/fix-protocol/schema/fix_protocol_core"^^xsd:anyURI ;
@@ -1288,15 +1288,15 @@
 	linkml:typeof <https://w3id.org/lmodel/fix-protocol/string> ;
 	linkml:uri "http://www.w3.org/2001/XMLSchema#string"^^xsd:anyURI .
 <https://w3id.org/lmodel/fix-protocol/fix_protocol> dcterms:license "Apache-2.0" ;
-	dcterms:source "https://github.com/FIXTradingCommunity/orchestrations/blob/cd24169a2abd8daba7c360987c7a46ca11873a12/FIX%20Standard/OrchestraFIXLatest.xml"^^xsd:anyURI ;
+	dcterms:source "https://github.com/FIXTradingCommunity/orchestrations/blob/ed111f1bd84bb4e7209e52f939aefe83b86cbc7f/FIX%20Standard/OrchestraFIXLatest.xml"^^xsd:anyURI ;
 	dcterms:title "FIX Latest" ;
-	pav:version "FIX.Latest_EP312" ;
+	pav:version "FIX.Latest_EP313" ;
 	schema1:keywords "FIX Latest" , "FIX" , "Orchestra" , "financial messaging" , "trading" ;
 	a linkml:SchemaDefinition ;
 	rdfs:seeAlso "https://github.com/FIXTradingCommunity/orchestrations"^^xsd:anyURI , "https://lmodel.github.io/fix-protocol"^^xsd:anyURI ;
 	skos:note "The version is the extension pack the catalogue renders. upstream/ holds FIX Latest's Orchestra file unchanged, scripts/fix_latest_to_records.py writes the catalogue from it, and scripts/check_upstream_release.py reports when FIX publishes another." ;
-	sh:declare _:c14n12 , _:c14n13 , _:c14n14 , _:c14n17 , _:c14n18 , _:c14n19 , _:c14n20 , _:c14n21 , _:c14n23 , _:c14n25 , _:c14n26 , _:c14n3 , _:c14n5 , _:c14n6 , _:c14n9 ;
-	linkml:annotations _:c14n1 , _:c14n27 , _:c14n32 , _:c14n8 ;
+	sh:declare _:c14n11 , _:c14n12 , _:c14n13 , _:c14n17 , _:c14n18 , _:c14n19 , _:c14n20 , _:c14n21 , _:c14n23 , _:c14n26 , _:c14n27 , _:c14n3 , _:c14n5 , _:c14n6 , _:c14n8 ;
+	linkml:annotations _:c14n1 , _:c14n15 , _:c14n24 , _:c14n28 ;
 	linkml:classes <https://w3id.org/lmodel/fix-protocol/FixCategory> , <https://w3id.org/lmodel/fix-protocol/FixCode> , <https://w3id.org/lmodel/fix-protocol/FixCodeSet> , <https://w3id.org/lmodel/fix-protocol/FixComponent> , <https://w3id.org/lmodel/fix-protocol/FixDatatype> , <https://w3id.org/lmodel/fix-protocol/FixElement> , <https://w3id.org/lmodel/fix-protocol/FixField> , <https://w3id.org/lmodel/fix-protocol/FixGroup> , <https://w3id.org/lmodel/fix-protocol/FixMappedDatatype> , <https://w3id.org/lmodel/fix-protocol/FixMember> , <https://w3id.org/lmodel/fix-protocol/FixMessage> , <https://w3id.org/lmodel/fix-protocol/FixNumInGroup> , <https://w3id.org/lmodel/fix-protocol/FixPedigreeMixin> , <https://w3id.org/lmodel/fix-protocol/FixRepository> , <https://w3id.org/lmodel/fix-protocol/FixSection> ;
 	linkml:default_prefix "fix_protocol" ;
 	linkml:default_range <https://w3id.org/lmodel/fix-protocol/string> ;
@@ -1307,7 +1307,7 @@
 	linkml:metamodel_version "1.12.0" ;
 	linkml:slots <https://w3id.org/lmodel/fix-protocol/FixCategory_id> , <https://w3id.org/lmodel/fix-protocol/FixCodeSet_id> , <https://w3id.org/lmodel/fix-protocol/FixCode_id> , <https://w3id.org/lmodel/fix-protocol/FixComponent_id> , <https://w3id.org/lmodel/fix-protocol/FixDatatype_id> , <https://w3id.org/lmodel/fix-protocol/FixField_id> , <https://w3id.org/lmodel/fix-protocol/FixGroup_fix_members> , <https://w3id.org/lmodel/fix-protocol/FixGroup_id> , <https://w3id.org/lmodel/fix-protocol/FixMessage_fix_members> , <https://w3id.org/lmodel/fix-protocol/FixMessage_id> , <https://w3id.org/lmodel/fix-protocol/FixSection_id> , <https://w3id.org/lmodel/fix-protocol/abbr_name> , <https://w3id.org/lmodel/fix-protocol/added_in> , <https://w3id.org/lmodel/fix-protocol/added_in_ep> , <https://w3id.org/lmodel/fix-protocol/deprecated_in> , <https://w3id.org/lmodel/fix-protocol/deprecated_in_ep> , <https://w3id.org/lmodel/fix-protocol/fixCategory__category_kind> , <https://w3id.org/lmodel/fix-protocol/fixCategory__include_file> , <https://w3id.org/lmodel/fix-protocol/fixCodeSet__code_set_datatype> , <https://w3id.org/lmodel/fix-protocol/fixCodeSet__fix_codes> , <https://w3id.org/lmodel/fix-protocol/fixCode__code_group> , <https://w3id.org/lmodel/fix-protocol/fixCode__code_value> , <https://w3id.org/lmodel/fix-protocol/fixCode__sort_order> , <https://w3id.org/lmodel/fix-protocol/fixDatatype__base_type> , <https://w3id.org/lmodel/fix-protocol/fixDatatype__mapped_datatypes> , <https://w3id.org/lmodel/fix-protocol/fixField__base_category> , <https://w3id.org/lmodel/fix-protocol/fixField__base_category_abbr_name> , <https://w3id.org/lmodel/fix-protocol/fixField__discriminator_field> , <https://w3id.org/lmodel/fix-protocol/fixField__field_code_set> , <https://w3id.org/lmodel/fix-protocol/fixField__field_datatype> , <https://w3id.org/lmodel/fix-protocol/fixField__length_field> , <https://w3id.org/lmodel/fix-protocol/fixField__union_datatype> , <https://w3id.org/lmodel/fix-protocol/fixGroup__num_in_group> , <https://w3id.org/lmodel/fix-protocol/fixMappedDatatype__mapped_base> , <https://w3id.org/lmodel/fix-protocol/fixMappedDatatype__mapped_builtin> , <https://w3id.org/lmodel/fix-protocol/fixMappedDatatype__mapped_min_inclusive> , <https://w3id.org/lmodel/fix-protocol/fixMappedDatatype__mapped_pattern> , <https://w3id.org/lmodel/fix-protocol/fixMappedDatatype__mapped_standard> , <https://w3id.org/lmodel/fix-protocol/fixMember__fixml_inlined> , <https://w3id.org/lmodel/fix-protocol/fixMember__member_component> , <https://w3id.org/lmodel/fix-protocol/fixMember__member_field> , <https://w3id.org/lmodel/fix-protocol/fixMember__member_group> , <https://w3id.org/lmodel/fix-protocol/fixMember__presence> , <https://w3id.org/lmodel/fix-protocol/fixMessage__msg_type> , <https://w3id.org/lmodel/fix-protocol/fixNumInGroup__count_field> , <https://w3id.org/lmodel/fix-protocol/fixRepository__fix_categories> , <https://w3id.org/lmodel/fix-protocol/fixRepository__fix_code_sets> , <https://w3id.org/lmodel/fix-protocol/fixRepository__fix_components> , <https://w3id.org/lmodel/fix-protocol/fixRepository__fix_datatypes> , <https://w3id.org/lmodel/fix-protocol/fixRepository__fix_fields> , <https://w3id.org/lmodel/fix-protocol/fixRepository__fix_groups> , <https://w3id.org/lmodel/fix-protocol/fixRepository__fix_messages> , <https://w3id.org/lmodel/fix-protocol/fixRepository__fix_sections> , <https://w3id.org/lmodel/fix-protocol/fixRepository__metadata_conforms_to> , <https://w3id.org/lmodel/fix-protocol/fixRepository__metadata_created> , <https://w3id.org/lmodel/fix-protocol/fixRepository__metadata_creator> , <https://w3id.org/lmodel/fix-protocol/fixRepository__metadata_description> , <https://w3id.org/lmodel/fix-protocol/fixRepository__metadata_format> , <https://w3id.org/lmodel/fix-protocol/fixRepository__metadata_publisher> , <https://w3id.org/lmodel/fix-protocol/fixRepository__metadata_rights> , <https://w3id.org/lmodel/fix-protocol/fixRepository__metadata_source> , <https://w3id.org/lmodel/fix-protocol/fixRepository__metadata_title> , <https://w3id.org/lmodel/fix-protocol/fixRepository__repository_name> , <https://w3id.org/lmodel/fix-protocol/fixRepository__repository_version> , <https://w3id.org/lmodel/fix-protocol/fixSection__section_order> , <https://w3id.org/lmodel/fix-protocol/fix_members> , <https://w3id.org/lmodel/fix-protocol/fixml_file_name> , <https://w3id.org/lmodel/fix-protocol/fixml_not_required> , <https://w3id.org/lmodel/fix-protocol/id> , <https://w3id.org/lmodel/fix-protocol/in_category> , <https://w3id.org/lmodel/fix-protocol/in_section> , <https://w3id.org/lmodel/fix-protocol/name> , <https://w3id.org/lmodel/fix-protocol/updated_in> , <https://w3id.org/lmodel/fix-protocol/updated_in_ep> ;
 	linkml:source_file "fix_protocol.yaml" ;
-	linkml:source_file_date "2026-11-06T07:41:51"^^xsd:dateTime ;
+	linkml:source_file_date "2026-12-14T23:06:47"^^xsd:dateTime ;
 	linkml:source_file_size 7099 ;
 	linkml:types <https://w3id.org/lmodel/fix-protocol/boolean> , <https://w3id.org/lmodel/fix-protocol/curie> , <https://w3id.org/lmodel/fix-protocol/date> , <https://w3id.org/lmodel/fix-protocol/date_or_datetime> , <https://w3id.org/lmodel/fix-protocol/datetime> , <https://w3id.org/lmodel/fix-protocol/decimal> , <https://w3id.org/lmodel/fix-protocol/double> , <https://w3id.org/lmodel/fix-protocol/fix_date> , <https://w3id.org/lmodel/fix-protocol/fix_extension_pack> , <https://w3id.org/lmodel/fix-protocol/fix_name> , <https://w3id.org/lmodel/fix-protocol/fix_version> , <https://w3id.org/lmodel/fix-protocol/float> , <https://w3id.org/lmodel/fix-protocol/integer> , <https://w3id.org/lmodel/fix-protocol/jsonpath> , <https://w3id.org/lmodel/fix-protocol/jsonpointer> , <https://w3id.org/lmodel/fix-protocol/ncname> , <https://w3id.org/lmodel/fix-protocol/nodeidentifier> , <https://w3id.org/lmodel/fix-protocol/objectidentifier> , <https://w3id.org/lmodel/fix-protocol/sparqlpath> , <https://w3id.org/lmodel/fix-protocol/string> , <https://w3id.org/lmodel/fix-protocol/time> , <https://w3id.org/lmodel/fix-protocol/uri> , <https://w3id.org/lmodel/fix-protocol/uriorcurie> .
 <https://w3id.org/lmodel/fix-protocol/fix_sections> dcterms:title "Sections" ;
@@ -1735,12 +1735,14 @@
 	linkml:uri "http://www.w3.org/2001/XMLSchema#anyURI"^^xsd:anyURI .
 _:c14n1 skos:example "https://github.com/FIXTradingCommunity/orchestrations" ;
 	linkml:tag "upstream_repository"^^xsd:anyURI .
-_:c14n12 sh:namespace "https://w3id.org/lmodel/fix-protocol/code_set/"^^xsd:anyURI ;
+_:c14n11 sh:namespace "https://w3id.org/lmodel/fix-protocol/code_set/"^^xsd:anyURI ;
 	sh:prefix "fix_code_set" .
-_:c14n13 sh:namespace "https://w3id.org/linkml/"^^xsd:anyURI ;
+_:c14n12 sh:namespace "https://w3id.org/linkml/"^^xsd:anyURI ;
 	sh:prefix "linkml" .
-_:c14n14 sh:namespace "https://w3id.org/lmodel/fix-protocol/group/"^^xsd:anyURI ;
+_:c14n13 sh:namespace "https://w3id.org/lmodel/fix-protocol/group/"^^xsd:anyURI ;
 	sh:prefix "fix_group" .
+_:c14n15 skos:example "2026-11-06" ;
+	linkml:tag "upstream_created"^^xsd:anyURI .
 _:c14n17 sh:namespace "https://w3id.org/lmodel/fix-protocol/section/"^^xsd:anyURI ;
 	sh:prefix "fix_section" .
 _:c14n18 sh:namespace "http://www.w3.org/2001/XMLSchema#"^^xsd:anyURI ;
@@ -1753,16 +1755,16 @@ _:c14n21 sh:namespace "https://w3id.org/lmodel/fix-protocol/"^^xsd:anyURI ;
 	sh:prefix "fix_protocol" .
 _:c14n23 sh:namespace "http://fixprotocol.io/2020/orchestra/repository/"^^xsd:anyURI ;
 	sh:prefix "fixr" .
-_:c14n25 sh:namespace "https://w3id.org/lmodel/fix-orchestra/"^^xsd:anyURI ;
+_:c14n24 skos:example "ed111f1bd84bb4e7209e52f939aefe83b86cbc7f" ;
+	linkml:tag "upstream_commit"^^xsd:anyURI .
+_:c14n26 sh:namespace "https://w3id.org/lmodel/fix-orchestra/"^^xsd:anyURI ;
 	sh:prefix "fix_orchestra" .
-_:c14n26 sh:namespace "https://w3id.org/lmodel/fix-protocol/field/"^^xsd:anyURI ;
+_:c14n27 sh:namespace "https://w3id.org/lmodel/fix-protocol/field/"^^xsd:anyURI ;
 	sh:prefix "fix_field" .
-_:c14n27 skos:example "Apache-2.0" ;
+_:c14n28 skos:example "Apache-2.0" ;
 	linkml:tag "upstream_license"^^xsd:anyURI .
 _:c14n3 sh:namespace "https://w3id.org/lmodel/fix-protocol/message/"^^xsd:anyURI ;
 	sh:prefix "fix_message" .
-_:c14n32 skos:example "2026-09-08" ;
-	linkml:tag "upstream_created"^^xsd:anyURI .
 _:c14n34 a linkml:AnonymousClassExpression ;
 	linkml:slot_conditions <https://w3id.org/lmodel/fix-protocol/member_component> , <https://w3id.org/lmodel/fix-protocol/member_field> , <https://w3id.org/lmodel/fix-protocol/member_group> .
 _:c14n35 a linkml:AnonymousClassExpression ;
@@ -1777,8 +1779,6 @@ _:c14n5 sh:namespace "https://w3id.org/lmodel/fix-protocol/datatype/"^^xsd:anyUR
 	sh:prefix "fix_datatype" .
 _:c14n6 sh:namespace "http://purl.org/dc/terms/"^^xsd:anyURI ;
 	sh:prefix "dcterms" .
-_:c14n8 skos:example "cd24169a2abd8daba7c360987c7a46ca11873a12" ;
-	linkml:tag "upstream_commit"^^xsd:anyURI .
-_:c14n9 sh:namespace "https://w3id.org/lmodel/fix-protocol/component/"^^xsd:anyURI ;
+_:c14n8 sh:namespace "https://w3id.org/lmodel/fix-protocol/component/"^^xsd:anyURI ;
 	sh:prefix "fix_component" .
 

@@ -1,13 +1,13 @@
-# FIX Latest at FIX.Latest_EP312: fields. scripts/fix_latest_to_records.py writes this
+# FIX Latest at FIX.Latest_EP313: fields. scripts/fix_latest_to_records.py writes this
 # file from upstream/OrchestraFIXLatest.xml, so regenerate it, never edit it.
 #
 # Copyright (c) FIX Protocol Ltd. The file is copied from
-# FIXTradingCommunity/orchestrations at cd24169a2abd8daba7c360987c7a46ca11873a12,
+# FIXTradingCommunity/orchestrations at ed111f1bd84bb4e7209e52f939aefe83b86cbc7f,
 # which is licensed under the Apache License, Version 2.0. This file restates its
 # names, numbers and codes as records and leaves its descriptive text out, as
 # NOTICE says.
 repository_name: FIX.Latest
-repository_version: FIX.Latest_EP312
+repository_version: FIX.Latest_EP313
 fix_fields:
   - id: fix_field:1
     name: Account
@@ -39301,6 +39301,9 @@ fix_fields:
     field_datatype: fix_datatype:NumInGroup
     added_in: FIX.Latest
     added_in_ep: 305
+    updated_in: FIX.Latest
+    updated_in_ep: 313
+    fixml_not_required: true
   - id: fix_field:3135
     name: TradingServiceType
     abbr_name: Typ
@@ -39333,3 +39336,15 @@ fix_fields:
     field_datatype: fix_datatype:String
     added_in: FIX.Latest
     added_in_ep: 305
+  - id: fix_field:3167
+    name: UnderlyingSettlDate
+    abbr_name: SettlDt
+    field_datatype: fix_datatype:LocalMktDate
+    added_in: FIX.Latest
+    added_in_ep: 313
+  - id: fix_field:3168
+    name: OrderSubStatus
+    abbr_name: OrdSubStat
+    field_code_set: fix_code_set:3168
+    added_in: FIX.Latest
+    added_in_ep: 313

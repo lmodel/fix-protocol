@@ -5,8 +5,8 @@ title: FIX Latest data dictionary
 description: >-
   FIX Latest's data dictionary: the datatypes, the code sets with their codes,
   and the fields that carry values on the wire.
-version: FIX.Latest_EP312
-source: https://github.com/FIXTradingCommunity/orchestrations/blob/cd24169a2abd8daba7c360987c7a46ca11873a12/FIX%20Standard/OrchestraFIXLatest.xml
+version: FIX.Latest_EP313
+source: https://github.com/FIXTradingCommunity/orchestrations/blob/ed111f1bd84bb4e7209e52f939aefe83b86cbc7f/FIX%20Standard/OrchestraFIXLatest.xml
 license: Apache-2.0
 see_also:
   - https://lmodel.github.io/fix-protocol

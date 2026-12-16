@@ -45,9 +45,11 @@ def test_copies_match_the_pinned_blobs():
 
 
 def test_the_file_names_the_pinned_edition_and_date():
+    """The repository element names the edition, read as the watch reads it, since the
+    XML declaration has a version attribute too."""
     head = UPSTREAM_FILE.read_bytes()[:2048]
     pinned = _watch().header()
-    assert re.search(rb'version="([^"]+)"', head).group(1).decode() == pinned["version"]
+    assert _watch().VERSION.search(head).group(1).decode() == pinned["version"]
     created = re.search(rb"<dcterms:created>([^<]+)<", head).group(1).decode()
     assert created == pinned["created"]
     assert re.fullmatch(r"[0-9a-f]{40}", pinned["commit"])
