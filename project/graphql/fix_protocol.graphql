@@ -1,5 +1,5 @@
 # metamodel_version: 1.12.0
-# version: FIX.Latest_EP313
+# version: FIX.Latest_EP314
 enum FixCategoryKind
   {
     Message

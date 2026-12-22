@@ -5,8 +5,8 @@ title: FIX Latest message structure
 description: >-
   How FIX Latest builds its messages: the messages, the components and
   repeating groups they reuse, and the ordered members of each.
-version: FIX.Latest_EP313
-source: https://github.com/FIXTradingCommunity/orchestrations/blob/ed111f1bd84bb4e7209e52f939aefe83b86cbc7f/FIX%20Standard/OrchestraFIXLatest.xml
+version: FIX.Latest_EP314
+source: https://github.com/FIXTradingCommunity/orchestrations/blob/76ea2b3bdc2e062900a13b661a4eea69a977bdd1/FIX%20Standard/OrchestraFIXLatest.xml
 license: Apache-2.0
 see_also:
   - https://lmodel.github.io/fix-protocol

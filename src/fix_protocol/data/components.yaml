@@ -1,13 +1,13 @@
-# FIX Latest at FIX.Latest_EP313: components. scripts/fix_latest_to_records.py writes this
+# FIX Latest at FIX.Latest_EP314: components. scripts/fix_latest_to_records.py writes this
 # file from upstream/OrchestraFIXLatest.xml, so regenerate it, never edit it.
 #
 # Copyright (c) FIX Protocol Ltd. The file is copied from
-# FIXTradingCommunity/orchestrations at ed111f1bd84bb4e7209e52f939aefe83b86cbc7f,
+# FIXTradingCommunity/orchestrations at 76ea2b3bdc2e062900a13b661a4eea69a977bdd1,
 # which is licensed under the Apache License, Version 2.0. This file restates its
 # names, numbers and codes as records and leaves its descriptive text out, as
 # NOTICE says.
 repository_name: FIX.Latest
-repository_version: FIX.Latest_EP313
+repository_version: FIX.Latest_EP314
 fix_components:
   - id: fix_component:1000
     name: CommissionData

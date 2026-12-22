@@ -30,7 +30,7 @@ from pydantic import (
 
 
 metamodel_version = "1.12.0"
-version = "FIX.Latest_EP313"
+version = "FIX.Latest_EP314"
 
 
 class ConfiguredBaseModel(BaseModel):
@@ -67,9 +67,9 @@ class LinkMLMeta(RootModel):
 
 
 linkml_meta = LinkMLMeta({'annotations': {'upstream_commit': {'tag': 'upstream_commit',
-                                         'value': 'ed111f1bd84bb4e7209e52f939aefe83b86cbc7f'},
+                                         'value': '76ea2b3bdc2e062900a13b661a4eea69a977bdd1'},
                      'upstream_created': {'tag': 'upstream_created',
-                                          'value': '2026-11-06'},
+                                          'value': '2026-11-13'},
                      'upstream_license': {'tag': 'upstream_license',
                                           'value': 'Apache-2.0'},
                      'upstream_repository': {'tag': 'upstream_repository',
@@ -133,7 +133,7 @@ linkml_meta = LinkMLMeta({'annotations': {'upstream_commit': {'tag': 'upstream_c
                           'prefix_reference': 'http://www.w3.org/2001/XMLSchema#'}},
      'see_also': ['https://lmodel.github.io/fix-protocol',
                   'https://github.com/FIXTradingCommunity/orchestrations'],
-     'source': 'https://github.com/FIXTradingCommunity/orchestrations/blob/ed111f1bd84bb4e7209e52f939aefe83b86cbc7f/FIX%20Standard/OrchestraFIXLatest.xml',
+     'source': 'https://github.com/FIXTradingCommunity/orchestrations/blob/76ea2b3bdc2e062900a13b661a4eea69a977bdd1/FIX%20Standard/OrchestraFIXLatest.xml',
      'source_file': 'src/fix_protocol/schema/fix_protocol.yaml',
      'title': 'FIX Latest'} )
 

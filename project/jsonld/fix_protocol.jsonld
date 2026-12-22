@@ -7,11 +7,11 @@
     },
     {
       "tag": "upstream_commit",
-      "value": "ed111f1bd84bb4e7209e52f939aefe83b86cbc7f"
+      "value": "76ea2b3bdc2e062900a13b661a4eea69a977bdd1"
     },
     {
       "tag": "upstream_created",
-      "value": "2026-11-06"
+      "value": "2026-11-13"
     },
     {
       "tag": "upstream_license",
@@ -23,7 +23,7 @@
   "comments": [
     "The version is the extension pack the catalogue renders. upstream/ holds FIX Latest's Orchestra file unchanged, scripts/fix_latest_to_records.py writes the catalogue from it, and scripts/check_upstream_release.py reports when FIX publishes another."
   ],
-  "source": "https://github.com/FIXTradingCommunity/orchestrations/blob/ed111f1bd84bb4e7209e52f939aefe83b86cbc7f/FIX%20Standard/OrchestraFIXLatest.xml",
+  "source": "https://github.com/FIXTradingCommunity/orchestrations/blob/76ea2b3bdc2e062900a13b661a4eea69a977bdd1/FIX%20Standard/OrchestraFIXLatest.xml",
   "see_also": [
     "https://lmodel.github.io/fix-protocol",
     "https://github.com/FIXTradingCommunity/orchestrations"
@@ -36,7 +36,7 @@
     "Orchestra"
   ],
   "id": "https://w3id.org/lmodel/fix-protocol",
-  "version": "FIX.Latest_EP313",
+  "version": "FIX.Latest_EP314",
   "imports": [
     "linkml:types",
     "./fix_protocol_core",
@@ -3348,7 +3348,7 @@
   ],
   "metamodel_version": "1.12.0",
   "source_file": "fix_protocol.yaml",
-  "source_file_date": "2026-12-14T23:06:47",
+  "source_file_date": "2026-12-22T01:25:06",
   "source_file_size": 7099,
   "@type": "SchemaDefinition",
   "@context": [
