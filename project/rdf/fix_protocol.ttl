@@ -16,7 +16,7 @@
 	linkml:attributes <https://w3id.org/lmodel/fix-protocol/category_kind> , <https://w3id.org/lmodel/fix-protocol/include_file> ;
 	linkml:class_uri "https://w3id.org/lmodel/fix-protocol/FixCategory"^^xsd:anyURI ;
 	linkml:definition_uri "https://w3id.org/lmodel/fix-protocol/FixCategory"^^xsd:anyURI ;
-	linkml:description "A group of messages within a section. Three categories belong to no section, and hold the shared components and the fields instead." ;
+	linkml:description "A group of messages in one section. Three categories belong to no section, and hold the shared components and the fields instead." ;
 	linkml:is_a <https://w3id.org/lmodel/fix-protocol/FixElement> ;
 	linkml:slot_usage _:c14n30 ;
 	linkml:slots <https://w3id.org/lmodel/fix-protocol/FixCategory_id> , <https://w3id.org/lmodel/fix-protocol/added_in> , <https://w3id.org/lmodel/fix-protocol/added_in_ep> , <https://w3id.org/lmodel/fix-protocol/deprecated_in> , <https://w3id.org/lmodel/fix-protocol/deprecated_in_ep> , <https://w3id.org/lmodel/fix-protocol/fixCategory__category_kind> , <https://w3id.org/lmodel/fix-protocol/fixCategory__include_file> , <https://w3id.org/lmodel/fix-protocol/fixml_file_name> , <https://w3id.org/lmodel/fix-protocol/fixml_not_required> , <https://w3id.org/lmodel/fix-protocol/in_section> , <https://w3id.org/lmodel/fix-protocol/name> , <https://w3id.org/lmodel/fix-protocol/updated_in> , <https://w3id.org/lmodel/fix-protocol/updated_in_ep> .

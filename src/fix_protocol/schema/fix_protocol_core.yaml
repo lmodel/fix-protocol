@@ -323,7 +323,7 @@ classes:
   FixCategory:
     title: Category
     description: >-
-      A group of messages within a section. Three categories belong to no
+      A group of messages in one section. Three categories belong to no
       section, and hold the shared components and the fields instead.
     is_a: FixElement
     slots:

@@ -2,7 +2,7 @@
     "$defs": {
         "FixCategory": {
             "additionalProperties": false,
-            "description": "A group of messages within a section. Three categories belong to no section, and hold the shared components and the fields instead.",
+            "description": "A group of messages in one section. Three categories belong to no section, and hold the shared components and the fields instead.",
             "properties": {
                 "added_in": {
                     "description": "The FIX version that added the element.",

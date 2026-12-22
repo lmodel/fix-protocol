@@ -90,7 +90,7 @@ export interface FixSection extends FixElement {
 
 
 /**
- * A group of messages within a section. Three categories belong to no section, and hold the shared components and the fields instead.
+ * A group of messages in one section. Three categories belong to no section, and hold the shared components and the fields instead.
  */
 export interface FixCategory extends FixElement {
     /** The FIXML schema file that holds the section's or category's elements, by its file name. */

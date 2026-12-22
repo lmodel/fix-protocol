@@ -1591,7 +1591,7 @@
     },
     "FixCategory": {
       "name": "FixCategory",
-      "description": "A group of messages within a section. Three categories belong to no section, and hold the shared components and the fields instead.",
+      "description": "A group of messages in one section. Three categories belong to no section, and hold the shared components and the fields instead.",
       "title": "Category",
       "from_schema": "https://w3id.org/lmodel/fix-protocol",
       "exact_mappings": [

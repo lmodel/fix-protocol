@@ -338,7 +338,7 @@ class FixSection(FixElement):
 
 class FixCategory(FixElement):
     """
-    A group of messages within a section. Three categories belong to no section, and hold the shared components and the fields instead.
+    A group of messages in one section. Three categories belong to no section, and hold the shared components and the fields instead.
     """
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'exact_mappings': ['fix_orchestra:OrchestraCategoryV10', 'fixr:categoryType'],
          'from_schema': 'https://w3id.org/lmodel/fix-protocol/schema/fix_protocol_core',
