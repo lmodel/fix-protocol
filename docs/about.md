@@ -41,10 +41,10 @@ Nothing comes from fixtrading.org. The earlier schema described the online speci
 - a category in a section groups messages, a message's category is in a section, and a category of fields holds no message, component or group;
 - a field gives a short name in a base category only when it names that category.
 
-FIX Latest breaks two of these rules, and `tests/upstream_departures.yaml` names both:
+FIX Latest breaks two of these rules, and `tests/upstream_departures.yaml` names each place it does:
 
 - the MsgType code BQ states no `added`;
-- the raw-data field EncodedMDEntryStatusText names no length field.
+- two codes of TransferRejectReasonCodeSet reuse the identifiers of two older codes in the set.
 
 ## Your own text
 
