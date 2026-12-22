@@ -8,7 +8,7 @@ The `v0.0.0` tag is a baseline, not a release: it marks where versioning starts 
 
 ### Changed
 
-- **The catalogue holds every element of FIX Latest at extension pack 313 as a record**, `FIX.Latest_EP313` at commit `ed111f1`, which adds two fields, a code set and nine codes.
+- **The catalogue holds every element of FIX Latest at extension pack 314 as a record**, `FIX.Latest_EP314` at commit `76ea2b3`, which adds 12 fields, four code sets, a repeating group and 34 codes.
 
 ### Fixed
 

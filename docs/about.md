@@ -21,7 +21,7 @@ A member with no `presence` is optional, as Orchestra 1.0 defines.
 
 ## What the catalogue leaves out
 
-The file carries FIX's descriptions of its elements in 21,623 documentation elements. Neither the catalogue nor anything generated from it holds them, and every title and description in the schema, the docs and the bundle is this project's own. [NOTICE](../NOTICE) gives the reasons, and `tests/test_own_words.py` checks both.
+The file carries FIX's descriptions of its elements in 21,677 documentation elements. Neither the catalogue nor anything generated from it holds them, and every title and description in the schema, the docs and the bundle is this project's own. [NOTICE](../NOTICE) gives the reasons, and `tests/test_own_words.py` checks both.
 
 Nothing comes from fixtrading.org. The earlier schema described the online specification's chapters: business areas, footnotes, page layouts, committees and the like. Those pages are under a licence that allows no adapted copy, and the Orchestra file states what they said about messages and fields, so that part is gone.
 

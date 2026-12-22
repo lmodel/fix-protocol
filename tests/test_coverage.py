@@ -175,7 +175,7 @@ def test_every_element_is_its_record_and_nothing_more():
         for element, record in zip(holder, records):
             assert record == expected(element), record["id"]
             compared += 1
-    assert compared == 5 + 34 + 38 + 695 + 6205 + 167 + 580 + 181
+    assert compared == 5 + 34 + 38 + 698 + 6215 + 167 + 581 + 181
 
 
 def test_the_repositories_name_version_and_metadata():
@@ -199,14 +199,14 @@ def test_the_counts_of_each_kind():
         "fix_sections": 5,
         "fix_categories": 34,
         "fix_datatypes": 38,
-        "fix_code_sets": 695,
-        "fix_fields": 6205,
+        "fix_code_sets": 698,
+        "fix_fields": 6215,
         "fix_components": 167,
-        "fix_groups": 580,
+        "fix_groups": 581,
         "fix_messages": 181,
     }
     codes = sum(len(s["fix_codes"]) for s in conversion.catalogue()["fix_code_sets"])
-    assert codes == 5754
+    assert codes == 5779
 
 
 def test_every_alias_is_a_name_fix_writes():

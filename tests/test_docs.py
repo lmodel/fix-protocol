@@ -44,8 +44,8 @@ def test_the_readme_and_changelog_name_the_edition():
     edition = conversion.documents()["repository"]
     pack = edition["repository_version"].rpartition("_EP")[2]
     readme = _text("README.md")
-    assert f"extension pack {pack}, of 6 November 2026" in readme
-    assert edition["metadata_created"] == "2026-11-06"
+    assert f"extension pack {pack}, of 13 November 2026" in readme
+    assert edition["metadata_created"] == "2026-11-13"
     changelog = _text("CHANGELOG.md")
     assert f"extension pack {pack} as a record" in changelog
     assert edition["repository_version"] in changelog
