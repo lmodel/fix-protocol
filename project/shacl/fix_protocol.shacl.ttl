@@ -4,7 +4,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix sh: <http://www.w3.org/ns/shacl#> .
 fix_protocol:FixCategory a sh:NodeShape ;
-	rdfs:comment "A group of messages within a section. Three categories belong to no section, and hold the shared components and the fields instead." ;
+	rdfs:comment "A group of messages in one section. Three categories belong to no section, and hold the shared components and the fields instead." ;
 	rdfs:label "Category" ;
 	sh:closed true ;
 	sh:ignoredProperties _:c14n51 ;

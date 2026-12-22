@@ -1,8 +1,8 @@
 # The commit of FIXTradingCommunity/orchestrations that upstream/ copies, the
 # extension pack its FIX Latest file names, and the file's creation date. Each row
 # below is a file's path in that repository and its git object hash.
-# commit: ed111f1bd84bb4e7209e52f939aefe83b86cbc7f
-# version: FIX.Latest_EP313
-# created: 2026-11-06
-FIX Standard/OrchestraFIXLatest.xml	80156f16df1bfff4a369a0b5540f8a93a27ffd12
+# commit: 76ea2b3bdc2e062900a13b661a4eea69a977bdd1
+# version: FIX.Latest_EP314
+# created: 2026-11-13
+FIX Standard/OrchestraFIXLatest.xml	e457217c5818808d7121446dfa1e2a3e924d6dc1
 LICENSE	8dada3edaf50dbc082c9a125058f25def75e625a

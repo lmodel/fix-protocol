@@ -1,8 +1,8 @@
 syntax = "proto3";
 package fix_protocol;
 // metamodel_version: 1.12.0
-// version: FIX.Latest_EP313
-// A group of messages within a section. Three categories belong to no section, and hold the shared components and the fields instead.
+// version: FIX.Latest_EP314
+// A group of messages in one section. Three categories belong to no section, and hold the shared components and the fields instead.
 message FixCategory {
   // The element's name in FIX, such as NewOrderSingle or Symbol.
   string name = 1;

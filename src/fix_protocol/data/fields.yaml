@@ -1,13 +1,13 @@
-# FIX Latest at FIX.Latest_EP313: fields. scripts/fix_latest_to_records.py writes this
+# FIX Latest at FIX.Latest_EP314: fields. scripts/fix_latest_to_records.py writes this
 # file from upstream/OrchestraFIXLatest.xml, so regenerate it, never edit it.
 #
 # Copyright (c) FIX Protocol Ltd. The file is copied from
-# FIXTradingCommunity/orchestrations at ed111f1bd84bb4e7209e52f939aefe83b86cbc7f,
+# FIXTradingCommunity/orchestrations at 76ea2b3bdc2e062900a13b661a4eea69a977bdd1,
 # which is licensed under the Apache License, Version 2.0. This file restates its
 # names, numbers and codes as records and leaves its descriptive text out, as
 # NOTICE says.
 repository_name: FIX.Latest
-repository_version: FIX.Latest_EP313
+repository_version: FIX.Latest_EP314
 fix_fields:
   - id: fix_field:1
     name: Account
@@ -14934,6 +14934,8 @@ fix_fields:
     union_datatype: fix_datatype:Reserved100Plus
     added_in: FIX.5.0SP2
     added_in_ep: 189
+    updated_in: FIX.Latest
+    updated_in_ep: 314
   - id: fix_field:2444
     name: TransferReportType
     abbr_name: RptTyp
@@ -19026,6 +19028,7 @@ fix_fields:
     name: EncodedMDEntryStatusText
     abbr_name: EncStatTxt
     field_datatype: fix_datatype:data
+    length_field: fix_field:3108
     added_in: FIX.Latest
     added_in_ep: 300
   - id: fix_field:3110
@@ -39348,3 +39351,63 @@ fix_fields:
     field_code_set: fix_code_set:3168
     added_in: FIX.Latest
     added_in_ep: 313
+  - id: fix_field:3140
+    name: FirmTransferID
+    abbr_name: FirmXferID
+    field_datatype: fix_datatype:String
+    added_in: FIX.Latest
+    added_in_ep: 314
+  - id: fix_field:3141
+    name: FirmTransferLinkID
+    abbr_name: FirmXferLinkID
+    field_datatype: fix_datatype:String
+    added_in: FIX.Latest
+    added_in_ep: 314
+  - id: fix_field:3142
+    name: TransferSubScope
+    abbr_name: XferSubScope
+    field_code_set: fix_code_set:3142
+    added_in: FIX.Latest
+    added_in_ep: 314
+  - id: fix_field:3143
+    name: TradeDateQualifier
+    abbr_name: TrdDtQual
+    field_code_set: fix_code_set:3143
+    added_in: FIX.Latest
+    added_in_ep: 314
+  - id: fix_field:3144
+    name: ItemNumber
+    abbr_name: ItmNum
+    field_datatype: fix_datatype:int
+    added_in: FIX.Latest
+    added_in_ep: 314
+  - id: fix_field:3145
+    name: TotNumItems
+    abbr_name: TotNumItms
+    field_datatype: fix_datatype:int
+    added_in: FIX.Latest
+    added_in_ep: 314
+  - id: fix_field:3146
+    name: NoTransferAttributes
+    field_datatype: fix_datatype:NumInGroup
+    added_in: FIX.Latest
+    added_in_ep: 314
+    fixml_not_required: true
+  - id: fix_field:3147
+    name: TransferAttributeType
+    abbr_name: Typ
+    field_code_set: fix_code_set:3147
+    added_in: FIX.Latest
+    added_in_ep: 314
+  - id: fix_field:3148
+    name: TransferAttributeValue
+    abbr_name: Val
+    field_datatype: fix_datatype:String
+    added_in: FIX.Latest
+    added_in_ep: 314
+  - id: fix_field:3169
+    name: MarginAmtCurrencyCodeSource
+    abbr_name: CcySrc
+    field_code_set: fix_code_set:2897
+    added_in: FIX.Latest
+    added_in_ep: 314

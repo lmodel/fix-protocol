@@ -21,7 +21,7 @@ A member with no `presence` is optional, as Orchestra 1.0 defines.
 
 ## What the catalogue leaves out
 
-The file carries FIX's descriptions of its elements in 21,623 documentation elements. Neither the catalogue nor anything generated from it holds them, and every title and description in the schema, the docs and the bundle is this project's own. [NOTICE](../NOTICE) gives the reasons, and `tests/test_own_words.py` checks both.
+The file carries FIX's descriptions of its elements in 21,677 documentation elements. Neither the catalogue nor anything generated from it holds them, and every title and description in the schema, the docs and the bundle is this project's own. [NOTICE](../NOTICE) gives the reasons, and `tests/test_own_words.py` checks both.
 
 Nothing comes from fixtrading.org. The earlier schema described the online specification's chapters: business areas, footnotes, page layouts, committees and the like. Those pages are under a licence that allows no adapted copy, and the Orchestra file states what they said about messages and fields, so that part is gone.
 
@@ -41,10 +41,10 @@ Nothing comes from fixtrading.org. The earlier schema described the online speci
 - a category in a section groups messages, a message's category is in a section, and a category of fields holds no message, component or group;
 - a field gives a short name in a base category only when it names that category.
 
-FIX Latest breaks two of these rules, and `tests/upstream_departures.yaml` names both:
+FIX Latest breaks two of these rules, and `tests/upstream_departures.yaml` names each place it does:
 
 - the MsgType code BQ states no `added`;
-- the raw-data field EncodedMDEntryStatusText names no length field.
+- two codes of TransferRejectReasonCodeSet reuse the identifiers of two older codes in the set.
 
 ## Your own text
 

@@ -1,13 +1,13 @@
-# FIX Latest at FIX.Latest_EP313: messages. scripts/fix_latest_to_records.py writes this
+# FIX Latest at FIX.Latest_EP314: messages. scripts/fix_latest_to_records.py writes this
 # file from upstream/OrchestraFIXLatest.xml, so regenerate it, never edit it.
 #
 # Copyright (c) FIX Protocol Ltd. The file is copied from
-# FIXTradingCommunity/orchestrations at ed111f1bd84bb4e7209e52f939aefe83b86cbc7f,
+# FIXTradingCommunity/orchestrations at 76ea2b3bdc2e062900a13b661a4eea69a977bdd1,
 # which is licensed under the Apache License, Version 2.0. This file restates its
 # names, numbers and codes as records and leaves its descriptive text out, as
 # NOTICE says.
 repository_name: FIX.Latest
-repository_version: FIX.Latest_EP313
+repository_version: FIX.Latest_EP314
 fix_messages:
   - id: fix_message:1
     name: Heartbeat
@@ -13078,6 +13078,9 @@ fix_messages:
       - member_field: fix_field:15
         added_in: FIX.5.0SP2
         added_in_ep: 162
+      - member_field: fix_field:2897
+        added_in: FIX.Latest
+        added_in_ep: 314
       - member_field: fix_field:900
         added_in: FIX.5.0SP2
         added_in_ep: 117
@@ -14416,6 +14419,8 @@ fix_messages:
     in_category: fix_category:PositionMaintenance
     added_in: FIX.5.0SP2
     added_in_ep: 189
+    updated_in: FIX.Latest
+    updated_in_ep: 314
     fix_members:
       - member_component: fix_component:1024
         presence: required
@@ -14425,18 +14430,34 @@ fix_messages:
         presence: required
         added_in: FIX.5.0SP2
         added_in_ep: 189
+        updated_in: FIX.Latest
+        updated_in_ep: 314
       - member_field: fix_field:2437
         added_in: FIX.5.0SP2
         added_in_ep: 189
+        updated_in: FIX.Latest
+        updated_in_ep: 314
       - member_field: fix_field:2439
         added_in: FIX.5.0SP2
         added_in_ep: 189
       - member_field: fix_field:2440
         added_in: FIX.5.0SP2
         added_in_ep: 189
+      - member_field: fix_field:3140
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - member_field: fix_field:3141
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - member_field: fix_field:830
+        added_in: FIX.Latest
+        added_in_ep: 314
       - member_field: fix_field:2441
         added_in: FIX.5.0SP2
         added_in_ep: 189
+      - member_field: fix_field:3142
+        added_in: FIX.Latest
+        added_in_ep: 314
       - member_group: fix_group:1012
         presence: required
         added_in: FIX.5.0SP2
@@ -14453,6 +14474,9 @@ fix_messages:
       - member_field: fix_field:75
         added_in: FIX.5.0SP2
         added_in_ep: 189
+      - member_field: fix_field:3143
+        added_in: FIX.Latest
+        added_in_ep: 314
       - member_field: fix_field:60
         added_in: FIX.5.0SP2
         added_in_ep: 189
@@ -14477,9 +14501,24 @@ fix_messages:
       - member_field: fix_field:423
         added_in: FIX.5.0SP2
         added_in_ep: 189
+      - member_group: fix_group:1074
+        added_in: FIX.Latest
+        added_in_ep: 314
       - member_group: fix_group:1014
         added_in: FIX.5.0SP2
         added_in_ep: 189
+      - member_group: fix_group:2220
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - member_group: fix_group:2290
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - member_field: fix_field:3144
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - member_field: fix_field:3145
+        added_in: FIX.Latest
+        added_in_ep: 314
       - member_field: fix_field:58
         added_in: FIX.5.0SP2
         added_in_ep: 189
@@ -14489,6 +14528,18 @@ fix_messages:
       - member_field: fix_field:355
         added_in: FIX.5.0SP2
         added_in_ep: 189
+      - member_field: fix_field:2443
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - member_field: fix_field:1328
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - member_field: fix_field:1664
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - member_field: fix_field:1665
+        added_in: FIX.Latest
+        added_in_ep: 314
       - member_component: fix_component:1025
         presence: required
         added_in: FIX.5.0SP2
@@ -14500,6 +14551,8 @@ fix_messages:
     in_category: fix_category:PositionMaintenance
     added_in: FIX.5.0SP2
     added_in_ep: 189
+    updated_in: FIX.Latest
+    updated_in_ep: 314
     fix_members:
       - member_component: fix_component:1024
         presence: required
@@ -14529,6 +14582,15 @@ fix_messages:
       - member_field: fix_field:2441
         added_in: FIX.5.0SP2
         added_in_ep: 189
+      - member_field: fix_field:3142
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - member_field: fix_field:3140
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - member_field: fix_field:3141
+        added_in: FIX.Latest
+        added_in_ep: 314
       - member_group: fix_group:1012
         added_in: FIX.5.0SP2
         added_in_ep: 189
@@ -14601,6 +14663,9 @@ fix_messages:
       - member_field: fix_field:2441
         added_in: FIX.5.0SP2
         added_in_ep: 189
+      - member_field: fix_field:3142
+        added_in: FIX.Latest
+        added_in_ep: 314
       - member_group: fix_group:1012
         presence: required
         added_in: FIX.5.0SP2
@@ -14617,6 +14682,9 @@ fix_messages:
       - member_field: fix_field:75
         added_in: FIX.5.0SP2
         added_in_ep: 189
+      - member_field: fix_field:3143
+        added_in: FIX.Latest
+        added_in_ep: 314
       - member_field: fix_field:60
         added_in: FIX.5.0SP2
         added_in_ep: 189
@@ -14641,9 +14709,21 @@ fix_messages:
       - member_field: fix_field:423
         added_in: FIX.5.0SP2
         added_in_ep: 189
+      - member_group: fix_group:1074
+        added_in: FIX.Latest
+        added_in_ep: 314
       - member_group: fix_group:1014
         added_in: FIX.5.0SP2
         added_in_ep: 189
+      - member_group: fix_group:2220
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - member_group: fix_group:2290
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - member_field: fix_field:797
+        added_in: FIX.Latest
+        added_in_ep: 314
       - member_field: fix_field:1328
         added_in: FIX.5.0SP2
         added_in_ep: 189

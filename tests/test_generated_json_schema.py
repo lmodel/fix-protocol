@@ -42,8 +42,8 @@ def test_the_committed_file_is_the_generators_output():
 def test_the_top_of_the_schema_is_a_file_of_the_catalogue():
     """The file's root names the edition, and refuses another repository or key."""
     assert schema()["title"] == "fix_protocol"
-    assert schema()["version"] == "FIX.Latest_EP313"
-    top = {"repository_name": "FIX.Latest", "repository_version": "FIX.Latest_EP313"}
+    assert schema()["version"] == "FIX.Latest_EP314"
+    top = {"repository_name": "FIX.Latest", "repository_version": "FIX.Latest_EP314"}
     assert _validator().is_valid(top)
     assert not _validator().is_valid({**top, "repository_name": "FIX.4.4"})
     assert not _validator().is_valid({**top, "x": 1})

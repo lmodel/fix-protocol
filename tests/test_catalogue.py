@@ -42,7 +42,7 @@ def test_the_catalogue_is_the_converters_output():
 def test_each_file_names_the_edition():
     for document in conversion.documents().values():
         assert document["repository_name"] == "FIX.Latest"
-        assert document["repository_version"] == "FIX.Latest_EP313"
+        assert document["repository_version"] == "FIX.Latest_EP314"
 
 
 def test_the_whole_edition_keeps_the_rules_but_for_its_departures():

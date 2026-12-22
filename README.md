@@ -17,7 +17,7 @@ FIX Latest, the FIX application layer standard (LinkML)
 
 ## What it models
 
-The schema renders FIX Latest at extension pack 313, of 6 November 2026: the FIX Trading Community's FIX application layer, from its Orchestra file in [orchestrations](https://github.com/FIXTradingCommunity/orchestrations). Every section, category, datatype, code set, code, field, component, repeating group and message is a record that keeps FIX's names, numbers and codes and leaves FIX's descriptions out.
+The schema renders FIX Latest at extension pack 314, of 13 November 2026: the FIX Trading Community's FIX application layer, from its Orchestra file in [orchestrations](https://github.com/FIXTradingCommunity/orchestrations). Every section, category, datatype, code set, code, field, component, repeating group and message is a record that keeps FIX's names, numbers and codes and leaves FIX's descriptions out.
 
 `src/fix_protocol/data/` holds the records, `upstream/` holds FIX's file, pinned by hash, and `scripts/fix_latest_to_records.py` writes the first from the second. [docs/about.md](docs/about.md) says how a record reads and what it leaves out.
 

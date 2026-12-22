@@ -59,7 +59,7 @@ from linkml_runtime.linkml_model.types import Boolean, Integer, String, Uriorcur
 from linkml_runtime.utils.metamodelcore import Bool, URIorCURIE
 
 metamodel_version = "1.12.0"
-version = "FIX.Latest_EP313"
+version = "FIX.Latest_EP314"
 
 # Namespaces
 DCTERMS = CurieNamespace('dcterms', 'http://purl.org/dc/terms/')
@@ -376,8 +376,8 @@ class FixSection(FixElement):
 @dataclass(repr=False)
 class FixCategory(FixElement):
     """
-    A group of messages within a section. Three categories belong to no section, and hold the shared components and
-    the fields instead.
+    A group of messages in one section. Three categories belong to no section, and hold the shared components and the
+    fields instead.
     """
     _inherited_slots: ClassVar[list[str]] = []
 

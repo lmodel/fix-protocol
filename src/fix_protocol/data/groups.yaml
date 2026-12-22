@@ -1,13 +1,13 @@
-# FIX Latest at FIX.Latest_EP313: groups. scripts/fix_latest_to_records.py writes this
+# FIX Latest at FIX.Latest_EP314: groups. scripts/fix_latest_to_records.py writes this
 # file from upstream/OrchestraFIXLatest.xml, so regenerate it, never edit it.
 #
 # Copyright (c) FIX Protocol Ltd. The file is copied from
-# FIXTradingCommunity/orchestrations at ed111f1bd84bb4e7209e52f939aefe83b86cbc7f,
+# FIXTradingCommunity/orchestrations at 76ea2b3bdc2e062900a13b661a4eea69a977bdd1,
 # which is licensed under the Apache License, Version 2.0. This file restates its
 # names, numbers and codes as records and leaves its descriptive text out, as
 # NOTICE says.
 repository_name: FIX.Latest
-repository_version: FIX.Latest_EP313
+repository_version: FIX.Latest_EP314
 fix_groups:
   - id: fix_group:1007
     name: LegStipulations
@@ -7400,6 +7400,9 @@ fix_groups:
         added_in_ep: 102
         updated_in: FIX.5.0SP2
         updated_in_ep: 162
+      - member_field: fix_field:3169
+        added_in: FIX.Latest
+        added_in_ep: 314
       - member_field: fix_field:2088
         added_in: FIX.5.0SP2
         added_in_ep: 162
@@ -18578,3 +18581,20 @@ fix_groups:
       - member_field: fix_field:3136
         added_in: FIX.Latest
         added_in_ep: 305
+  - id: fix_group:2290
+    name: TransferAttributeGrp
+    abbr_name: XferAttrib
+    in_category: fix_category:PositionMaintenance
+    added_in: FIX.Latest
+    added_in_ep: 314
+    num_in_group:
+      count_field: fix_field:3146
+      added_in: FIX.Latest
+      added_in_ep: 314
+    fix_members:
+      - member_field: fix_field:3147
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - member_field: fix_field:3148
+        added_in: FIX.Latest
+        added_in_ep: 314

@@ -6,9 +6,13 @@
   why: >-
     The code BQ of MsgTypeCodeSet, SettlementObligationReport, states no added
     attribute. Every other code does, and the message it names states FIX.4.4.
-- id: fix_field:3109
-  rule: lengths_pair_with_data
+- id: fix_code:2443005
+  rule: unique_ids
   why: >-
-    EncodedMDEntryStatusText is raw data with no lengthId, while
-    EncodedMDEntryStatusTextLen, the Length field added beside it in the same
-    extension pack, is named by no field.
+    TransferRejectReasonCodeSet gives InvalidPrice, a code added in extension
+    pack 314, the id of InsufficientPosition, an older code of the same set.
+- id: fix_code:2443006
+  rule: unique_ids
+  why: >-
+    TransferRejectReasonCodeSet gives FundingIssue, a code added in extension
+    pack 314, the id of Other, an older code of the same set.

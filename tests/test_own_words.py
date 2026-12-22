@@ -77,7 +77,7 @@ def name_runs(size):
 
 
 def test_the_file_holds_the_text_these_tests_look_for():
-    assert len(documentation()) == 21623
+    assert len(documentation()) == 21677
     assert len(fix_runs(4)) > 80_000
 
 

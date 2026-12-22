@@ -41,7 +41,7 @@
 --     * Slot: deprecated_in Description: The FIX version that deprecated the element.
 --     * Slot: deprecated_in_ep Description: The extension pack that deprecated the element.
 --     * Slot: FixRepository_id Description: Autocreated FK slot
--- # Class: FixCategory Description: A group of messages within a section. Three categories belong to no section, and hold the shared components and the fields instead.
+-- # Class: FixCategory Description: A group of messages in one section. Three categories belong to no section, and hold the shared components and the fields instead.
 --     * Slot: fixml_file_name Description: The FIXML schema file that holds the section's or category's elements, by its file name.
 --     * Slot: in_section Description: The section a category belongs to.
 --     * Slot: fixml_not_required Description: True when the element is left out of FIXML, FIX's XML encoding.

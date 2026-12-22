@@ -1,7 +1,7 @@
 package example;
 
 /* metamodel_version: 1.12.0 */
-/* version: FIX.Latest_EP313 */
+/* version: FIX.Latest_EP314 */
 import java.net.URI;
 import java.time.LocalDate;
 import java.time.LocalTime;
@@ -10,7 +10,7 @@ import java.util.List;
 import lombok.*;
 
 /**
-  A group of messages within a section. Three categories belong to no section, and hold the shared components and the fields instead.
+  A group of messages in one section. Three categories belong to no section, and hold the shared components and the fields instead.
 **/
 @Data
 @EqualsAndHashCode(callSuper=false)

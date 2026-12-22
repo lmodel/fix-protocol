@@ -1,13 +1,13 @@
-# FIX Latest at FIX.Latest_EP313: code sets. scripts/fix_latest_to_records.py writes this
+# FIX Latest at FIX.Latest_EP314: code sets. scripts/fix_latest_to_records.py writes this
 # file from upstream/OrchestraFIXLatest.xml, so regenerate it, never edit it.
 #
 # Copyright (c) FIX Protocol Ltd. The file is copied from
-# FIXTradingCommunity/orchestrations at ed111f1bd84bb4e7209e52f939aefe83b86cbc7f,
+# FIXTradingCommunity/orchestrations at 76ea2b3bdc2e062900a13b661a4eea69a977bdd1,
 # which is licensed under the Apache License, Version 2.0. This file restates its
 # names, numbers and codes as records and leaves its descriptive text out, as
 # NOTICE says.
 repository_name: FIX.Latest
-repository_version: FIX.Latest_EP313
+repository_version: FIX.Latest_EP314
 fix_code_sets:
   - id: fix_code_set:4
     name: AdvSideCodeSet
@@ -2495,8 +2495,8 @@ fix_code_sets:
         code_value: '3'
         sort_order: 3
         added_in: FIX.4.0
-        updated_in: FIX.5.0SP2
-        updated_in_ep: 118
+        updated_in: FIX.Latest
+        updated_in_ep: 314
       - id: fix_code:87005
         name: Incomplete
         code_value: '4'
@@ -13990,6 +13990,8 @@ fix_code_sets:
         code_value: '1'
         sort_order: 1
         added_in: FIX.4.4
+        updated_in: FIX.Latest
+        updated_in_ep: 314
       - id: fix_code:665002
         name: MismatchedAccount
         code_value: '2'
@@ -16597,6 +16599,12 @@ fix_code_sets:
         sort_order: 89
         added_in: FIX.Latest
         added_in_ep: 313
+      - id: fix_code:803091
+        name: CustomerTypeIndicatorCode
+        code_value: '91'
+        sort_order: 90
+        added_in: FIX.Latest
+        added_in_ep: 314
   - id: fix_code_set:808
     name: AllocIntermedReqTypeCodeSet
     code_set_datatype: fix_datatype:int
@@ -18927,6 +18935,8 @@ fix_code_sets:
         code_value: '0'
         sort_order: 1
         added_in: FIX.4.4
+        updated_in: FIX.Latest
+        updated_in_ep: 314
       - id: fix_code:905002
         name: Accepted
         code_value: '1'
@@ -19320,6 +19330,8 @@ fix_code_sets:
         code_value: '1'
         sort_order: 1
         added_in: FIX.4.4
+        updated_in: FIX.Latest
+        updated_in_ep: 314
       - id: fix_code:940002
         name: ConfirmRejected
         code_value: '2'
@@ -25118,6 +25130,8 @@ fix_code_sets:
         sort_order: 3
         added_in: FIX.5.0SP2
         added_in_ep: 107
+        updated_in: FIX.Latest
+        updated_in_ep: 314
   - id: fix_code_set:1530
     name: RiskLimitTypeCodeSet
     code_set_datatype: fix_datatype:int
@@ -28350,11 +28364,13 @@ fix_code_sets:
     added_in_ep: 143
     fix_codes:
       - id: fix_code:1865001
-        name: ReceivedNotYetProcessed
+        name: Received
         code_value: '0'
         sort_order: 0
         added_in: FIX.5.0SP2
         added_in_ep: 143
+        updated_in: FIX.Latest
+        updated_in_ep: 314
       - id: fix_code:1865002
         name: Accepted
         code_value: '1'
@@ -28674,11 +28690,13 @@ fix_code_sets:
     added_in_ep: 150
     fix_codes:
       - id: fix_code:1896001
-        name: ReceivedNotProcessed
+        name: Received
         code_value: '0'
         sort_order: 0
         added_in: FIX.5.0SP2
         added_in_ep: 150
+        updated_in: FIX.Latest
+        updated_in_ep: 314
       - id: fix_code:1896002
         name: Accepted
         code_value: '1'
@@ -31567,6 +31585,8 @@ fix_code_sets:
         sort_order: 0
         added_in: FIX.5.0SP2
         added_in_ep: 189
+        updated_in: FIX.Latest
+        updated_in_ep: 314
       - id: fix_code:2442002
         name: RejectedByIntermediary
         code_value: '1'
@@ -31597,6 +31617,42 @@ fix_code_sets:
         sort_order: 5
         added_in: FIX.5.0SP2
         added_in_ep: 189
+      - id: fix_code:2442007
+        name: Rejected
+        code_value: '6'
+        sort_order: 6
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - id: fix_code:2442008
+        name: CancelPending
+        code_value: '7'
+        sort_order: 7
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - id: fix_code:2442009
+        name: Approved
+        code_value: '8'
+        sort_order: 8
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - id: fix_code:2442010
+        name: Disapproved
+        code_value: '9'
+        sort_order: 9
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - id: fix_code:2442011
+        name: DeclinedByIntermediary
+        code_value: '10'
+        sort_order: 10
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - id: fix_code:2442012
+        name: AcceptedByIntermediary
+        code_value: '11'
+        sort_order: 11
+        added_in: FIX.Latest
+        added_in_ep: 314
   - id: fix_code_set:2443
     name: TransferRejectReasonCodeSet
     code_set_datatype: fix_datatype:int
@@ -31628,17 +31684,57 @@ fix_code_sets:
         added_in: FIX.5.0SP2
         added_in_ep: 189
       - id: fix_code:2443005
-        name: UnknownPosition
+        name: InsufficientPosition
         code_value: '4'
         sort_order: 4
         added_in: FIX.5.0SP2
         added_in_ep: 189
+        updated_in: FIX.Latest
+        updated_in_ep: 314
       - id: fix_code:2443006
         name: Other
         code_value: '99'
-        sort_order: 99
+        sort_order: 5
         added_in: FIX.5.0SP2
         added_in_ep: 189
+        updated_in: FIX.Latest
+        updated_in_ep: 314
+      - id: fix_code:2443005
+        name: InvalidPrice
+        code_value: '5'
+        sort_order: 6
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - id: fix_code:2443006
+        name: FundingIssue
+        code_value: '6'
+        sort_order: 7
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - id: fix_code:2443007
+        name: PositionRiskLimitViolation
+        code_value: '7'
+        sort_order: 8
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - id: fix_code:2443008
+        name: TransferProhibited
+        code_value: '8'
+        sort_order: 9
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - id: fix_code:2443009
+        name: InvalidQuantity
+        code_value: '9'
+        sort_order: 10
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - id: fix_code:2443010
+        name: InvalidTradeDate
+        code_value: '10'
+        sort_order: 11
+        added_in: FIX.Latest
+        added_in_ep: 314
   - id: fix_code_set:2444
     name: TransferReportTypeCodeSet
     code_set_datatype: fix_datatype:int
@@ -32733,6 +32829,8 @@ fix_code_sets:
         sort_order: 1
         added_in: FIX.5.0SP2
         added_in_ep: 192
+        updated_in: FIX.Latest
+        updated_in_ep: 314
       - id: fix_code:2488003
         name: Rejected
         code_value: '2'
@@ -34039,6 +34137,30 @@ fix_code_sets:
         sort_order: 2
         added_in: FIX.5.0SP2
         added_in_ep: 230
+      - id: fix_code:2710004
+        name: OriginalPrice
+        code_value: '3'
+        sort_order: 3
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - id: fix_code:2710005
+        name: CurrentDaySettlementPrice
+        code_value: '4'
+        sort_order: 4
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - id: fix_code:2710006
+        name: PreviousDaySettlementPrice
+        code_value: '5'
+        sort_order: 5
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - id: fix_code:2710007
+        name: ZeroPrice
+        code_value: '6'
+        sort_order: 6
+        added_in: FIX.Latest
+        added_in_ep: 314
   - id: fix_code_set:2711
     name: MDValueTierCodeSet
     code_set_datatype: fix_datatype:int
@@ -35018,6 +35140,8 @@ fix_code_sets:
         sort_order: 1
         added_in: FIX.5.0SP2
         added_in_ep: 254
+        updated_in: FIX.Latest
+        updated_in_ep: 314
   - id: fix_code_set:2872
     name: TransactionAttributeTypeCodeSet
     code_set_datatype: fix_datatype:int
@@ -39035,11 +39159,13 @@ fix_code_sets:
     added_in_ep: 300
     fix_codes:
       - id: fix_code:3113001
-        name: ReceivedNotYetProcessed
+        name: Received
         code_value: '0'
         sort_order: 0
         added_in: FIX.Latest
         added_in_ep: 300
+        updated_in: FIX.Latest
+        updated_in_ep: 314
       - id: fix_code:3113002
         name: Accepted
         code_value: '1'
@@ -39232,3 +39358,69 @@ fix_code_sets:
         sort_order: 5
         added_in: FIX.Latest
         added_in_ep: 313
+  - id: fix_code_set:3142
+    name: TransferSubScopeCodeSet
+    code_set_datatype: fix_datatype:int
+    added_in: FIX.Latest
+    added_in_ep: 314
+    fix_codes:
+      - id: fix_code:3142001
+        name: EntirePortfolio
+        code_value: '0'
+        sort_order: 0
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - id: fix_code:3142002
+        name: PartialPortfolio
+        code_value: '1'
+        sort_order: 1
+        added_in: FIX.Latest
+        added_in_ep: 314
+  - id: fix_code_set:3143
+    name: TradeDateQualifierCodeSet
+    code_set_datatype: fix_datatype:int
+    added_in: FIX.Latest
+    added_in_ep: 314
+    fix_codes:
+      - id: fix_code:3143001
+        name: OriginalTradeDate
+        code_value: '0'
+        sort_order: 0
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - id: fix_code:3143002
+        name: TransferDate
+        code_value: '1'
+        sort_order: 1
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - id: fix_code:3143003
+        name: TransferDateMinusOne
+        code_value: '2'
+        sort_order: 2
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - id: fix_code:3143004
+        name: OtherDate
+        code_value: '3'
+        sort_order: 3
+        added_in: FIX.Latest
+        added_in_ep: 314
+  - id: fix_code_set:3147
+    name: TransferAttributeTypeCodeSet
+    code_set_datatype: fix_datatype:int
+    added_in: FIX.Latest
+    added_in_ep: 314
+    fix_codes:
+      - id: fix_code:3147001
+        name: ChangeInBeneficialOwnership
+        code_value: '0'
+        sort_order: 0
+        added_in: FIX.Latest
+        added_in_ep: 314
+      - id: fix_code:3147002
+        name: ChangeInOpenInterest
+        code_value: '1'
+        sort_order: 1
+        added_in: FIX.Latest
+        added_in_ep: 314

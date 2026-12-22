@@ -92,7 +92,7 @@ def _run(watch, answers, capsys, raw=None, argv=()):
 def test_an_unchanged_upstream_passes(watch, capsys):
     code, out = _run(watch, _answers(watch), capsys)
     assert code == 0, out
-    assert "is the pinned one, FIX.Latest_EP313" in out
+    assert "is the pinned one, FIX.Latest_EP314" in out
     assert "holds all 2 pinned files" in out
     assert "pinned Apache-2.0 file" in out
 
