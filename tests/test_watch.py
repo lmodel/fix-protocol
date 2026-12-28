@@ -6,7 +6,9 @@ answers, so they run offline. They show what the report says in each case the wa
 """
 
 import hashlib
+import http.client
 import importlib.util
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -135,11 +137,11 @@ def test_another_licence_name_is_reported(watch, capsys):
     assert "`CC-BY-ND-4.0`, not Apache-2.0" in out
 
 
-def test_a_failed_request_is_reported_and_fails(watch, capsys):
+def test_a_failed_request_is_reported(watch, capsys):
     answers = _answers(watch)
-    answers[""] = OSError("connection refused")
+    answers[""] = ConnectionRefusedError("connection refused")
     code, out = _run(watch, answers, capsys)
-    assert code == 1
+    assert code == 2
     assert "The licence check could not finish: `connection refused`" in out
 
 
@@ -214,3 +216,24 @@ def test_a_refresh_refuses_a_file_that_differs_from_the_tree(watch, tmp_path, ca
 def test_a_refresh_wants_a_whole_commit_hash(watch, capsys):
     code, _ = _run(watch, {}, capsys, argv=["--refresh", "cd24169"])
     assert code == 2
+
+
+@pytest.mark.parametrize(
+    ("err", "unanswered"),
+    [
+        (urllib.error.HTTPError("https://x.example", 403, "no", None, None), True),
+        (urllib.error.HTTPError("https://x.example", 429, "wait", None, None), True),
+        (urllib.error.HTTPError("https://x.example", 503, "busy", None, None), True),
+        (urllib.error.URLError(ConnectionRefusedError()), True),
+        (TimeoutError(), True),
+        (http.client.IncompleteRead(b""), True),
+        (urllib.error.HTTPError("https://x.example", 404, "gone", None, None), False),
+        (urllib.error.HTTPError("https://x.example", 302, "moved", None, None), False),
+        (urllib.error.URLError("refused a redirect"), False),
+        (ValueError("another shape"), False),
+        (FileNotFoundError("a pinned copy"), False),
+    ],
+)
+def test_which_failures_mean_no_answer(watch, err, unanswered):
+    """Only a source that refuses, is busy or breaks off did not answer."""
+    assert watch._unanswered(err) is unanswered
