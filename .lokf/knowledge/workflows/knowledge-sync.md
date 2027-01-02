@@ -14,12 +14,12 @@ sources:
   - resource: SECURITY.md
 generated:
   by: process:ktl-librarian
-  at: "2026-11-05T19:39:39Z"
+  at: "2027-01-02T12:33:12Z"
 status: draft
 ---
 
 # Knowledge sync (knowledge-sync.yaml)
 
-It reads the skills pin from the librarian workflow.[^github-workflows-knowledge-sync.yaml]
+It reads the ktl pin from `.lokf/pyproject.toml` each day.[^github-workflows-knowledge-sync.yaml]
 
 [^github-workflows-knowledge-sync.yaml]: .github/workflows/knowledge-sync.yaml, the workflow

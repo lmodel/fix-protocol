@@ -17,6 +17,9 @@ generated:
   by: process:ktl-librarian
   at: "2026-11-05T19:39:39Z"
 status: draft
+verified:
+  - by: process:ktl-librarian
+    at: "2027-01-02T12:33:12Z"
 ---
 
 # The upstream check

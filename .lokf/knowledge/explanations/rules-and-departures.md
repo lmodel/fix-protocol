@@ -16,7 +16,7 @@ sources:
     title: Rules beside the schema
 generated:
   by: process:ktl-librarian
-  at: "2026-11-05T19:50:21Z"
+  at: "2027-01-02T12:33:12Z"
 status: draft
 ---
 
@@ -24,14 +24,19 @@ status: draft
 
 The rules check what FIX's data keeps and no JSON Schema can state.[^tests-fix_rules.py] Among them:
 
-- each reference names a record that exists;
-- names, MsgTypes and the codes of a set are unique;
+- each identifier names one record, and each reference names a record that exists;
+- no two records of a kind share a name, no two messages share a MsgType, and no two codes of a set share a value or a name;
 - each message's MsgType is a code of the MsgType code set, and each code of that set names a message;
-- each code set, code, field, component, group and message states the FIX version that added it;
-- each message opens with the standard header and closes with the standard trailer;
-- a raw-data field names the field that gives its length.
+- an extension pack comes with its version, and each code set, code, field, component, group and message states the version that added it;
+- each message starts with the standard header and ends with the standard trailer;
+- a raw-data field names the Length field that gives its length, and no other field names one;
+- the field that counts a group's repeats is a NumInGroup, or takes a code set of NumInGroup values;
+- a code set's number is the tag of a field that takes it, and some field takes every code set;
+- a code of a char, int or Boolean code set has a value of that datatype;
+- a category in a section groups messages, a message's category is in a section, and a category of fields holds no message, component or group;
+- a field gives a short name in a base category only when it names that category.
 
-FIX Latest breaks two of them, the third and the last, and the departures file names both.[^docs-about.md]
+FIX Latest breaks two of these rules, and the departures file names each place it does: the MsgType code BQ states no `added`, and two codes of TransferRejectReasonCodeSet reuse the identifiers of two older codes in the set.[^docs-about.md]
 
 [^tests-fix_rules.py]: tests/fix_rules.py, the module's description
 [^docs-about.md]: docs/about.md, Rules beside the schema
