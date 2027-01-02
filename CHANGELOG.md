@@ -9,7 +9,7 @@ The `v0.0.0` tag is a baseline, not a release: it marks where versioning starts 
 ### Changed
 
 - **The catalogue holds every element of FIX Latest at extension pack 314 as a record**, `FIX.Latest_EP314` at commit `76ea2b3`, which adds 12 fields, four code sets, a repeating group and 34 codes.
-- **The sidecar copies and the skills pin are at Knowledge Trust Ladder [v0.80.0](https://github.com/noelmcloughlin/knowledge-trust-ladder/compare/v0.71.0...v0.80.0).**
+- **The sidecar copies and the skills pin are at Knowledge Trust Ladder [v0.81.0](https://github.com/noelmcloughlin/knowledge-trust-ladder/compare/v0.71.0...v0.81.0).**
 
 ### Fixed
 
