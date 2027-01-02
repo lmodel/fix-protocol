@@ -14,7 +14,7 @@ sources:
     title: Before opening a pull request
 generated:
   by: process:ktl-librarian
-  at: "2026-11-05T19:39:39Z"
+  at: "2027-01-02T12:33:12Z"
 status: draft
 ---
 
@@ -22,7 +22,7 @@ status: draft
 
 1. Edit the schema or the converter.
 2. Run `just gen-schema`, `just gen-project`, `just gen-doc` and `just lokf-adapt`.
-3. Run `just lint` and `just test`.
+3. Run `just test`, then the pre-commit hooks on what you staged (`uvx pre-commit run`).
 4. Commit what they changed with the edit.[^contributing.md]
 
 [^contributing.md]: CONTRIBUTING.md, Before opening a pull request

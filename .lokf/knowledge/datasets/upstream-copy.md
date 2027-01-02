@@ -3,7 +3,7 @@ type: Dataset
 id: https://w3id.org/lmodel/fix-protocol/knowledge/datasets/upstream-copy
 genre: reference
 title: The copy of FIX Latest
-description: "`upstream/`: FIX Latest's Orchestra file and the Apache-2.0 licence of the repository it comes from, unchanged, at commit `cd24169` of FIXTradingCommunity/orchestrations, pinned by git object hash."
+description: "`upstream/`: FIX Latest's Orchestra file and the Apache-2.0 licence of the repository it comes from, unchanged, at commit `76ea2b3` of FIXTradingCommunity/orchestrations, pinned by git object hash."
 resource: upstream
 derivedFrom:
   - https://w3id.org/lmodel/fix-protocol/knowledge/references/orchestrations-repository
@@ -18,7 +18,7 @@ sources:
     title: FIX Latest
 generated:
   by: process:ktl-librarian
-  at: "2026-11-05T19:39:39Z"
+  at: "2027-01-02T12:33:12Z"
 status: draft
 ---
 

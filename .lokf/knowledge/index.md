@@ -24,16 +24,16 @@ A [LOKF](https://lokf.nolan-nichols.com) knowledge base for fix-protocol. Every 
 
 # Datasets
 
-* [The FIX Latest LinkML schema](datasets/fix-protocol-linkml-schema.md) - The LinkML schema in `src/fix_protocol/schema/`: an umbrella over three modules that models each kind of element in FIX Latest, at extension pack 312, as a class with the `Fix` prefix.
+* [The FIX Latest LinkML schema](datasets/fix-protocol-linkml-schema.md) - The LinkML schema in `src/fix_protocol/schema/`: an umbrella over three modules that models each kind of element in FIX Latest, at extension pack 314, as a class with the `Fix` prefix.
 * [The core module](datasets/core-module.md) - `fix_protocol_core.yaml`: the types for a FIX version, an extension pack number and a FIX name, the pedigree every element records, the `FixElement` base, and the section and category classes.
 * [The data dictionary module](datasets/dictionary-module.md) - `fix_protocol_dictionary.yaml`: the classes for FIX's datatypes, the XML Schema types they map to, code sets, codes and fields.
 * [The message structure module](datasets/structure-module.md) - `fix_protocol_structure.yaml`: the classes for FIX's components, repeating groups and messages, with the ordered members each holds and the field that counts a group's repeats.
-* [The catalogue](datasets/catalogue.md) - `src/fix_protocol/data/`: every element of FIX Latest at extension pack 312 as a record, in seven files: 5 sections, 34 categories, 38 datatypes, 694 code sets with 5,745 codes, 6,203 fields, 167 components, 580 repeating groups and 181 messages.
-* [The copy of FIX Latest](datasets/upstream-copy.md) - `upstream/`: FIX Latest's Orchestra file and the Apache-2.0 licence of the repository it comes from, unchanged, at commit `cd24169` of FIXTradingCommunity/orchestrations, pinned by git object hash.
+* [The catalogue](datasets/catalogue.md) - `src/fix_protocol/data/`: every element of FIX Latest at extension pack 314 as a record, in seven files: 5 sections, 34 categories, 38 datatypes, 698 code sets with 5,779 codes, 6,215 fields, 167 components, 581 repeating groups and 181 messages.
+* [The copy of FIX Latest](datasets/upstream-copy.md) - `upstream/`: FIX Latest's Orchestra file and the Apache-2.0 licence of the repository it comes from, unchanged, at commit `76ea2b3` of FIXTradingCommunity/orchestrations, pinned by git object hash.
 * [The adapt copy](datasets/adapt-copy.md) - `.lokf/schema/fix-protocol.yaml`: the copy of the schema that `lokf adapt` writes for the knowledge bundle, with `FixElement` re-rooted on LOKF's `Concept`; a release carries it as `schema-<tag>-fix-protocol.yaml`.
-* [The neighbour copies](datasets/neighbour-copies.md) - `tests/neighbours/`: the adapt copies that 30 other lmodel repositories release, each pinned by checksum, which the tests hold this copy apart from.
+* [The neighbour copies](datasets/neighbour-copies.md) - `tests/neighbours/`: the adapt copies that 31 other lmodel repositories release, each pinned by checksum, which the tests hold this copy apart from.
 * [The example data](datasets/example-data.md) - `tests/data/`: a valid example of every class, a counter-example for each constraint the JSON Schema states, and one for each rule of `tests/fix_rules.py`, all copied from real records.
-* [Where FIX Latest breaks its own rules](datasets/upstream-departures.md) - `tests/upstream_departures.yaml`: the two places FIX Latest at extension pack 312 breaks a rule its data otherwise keeps, which the catalogue keeps as FIX wrote them.
+* [Where FIX Latest breaks its own rules](datasets/upstream-departures.md) - `tests/upstream_departures.yaml`: the three places FIX Latest at extension pack 314 breaks a rule its data otherwise keeps, which the catalogue keeps as FIX wrote them.
 * [Orchestra 1.0's names](datasets/orchestra-names.md) - `tests/upstream/orchestra-1.0-names.txt`: the names Orchestra 1.0 gives its types, elements and attributes, which the mapping test holds every `fixr:` mapping to.
 * [The generated artefacts](datasets/generated-artefacts.md) - What the LinkML generators write from the schema: `project/` (JSON Schema, JSON-LD, OWL, SHACL, ShEx, SQL, GraphQL, protobuf, TypeScript, Java, Excel), the Python datamodel in `src/fix_protocol/datamodel/`, and `docs/schema/`.
 
@@ -63,14 +63,14 @@ A [LOKF](https://lokf.nolan-nichols.com) knowledge base for fix-protocol. Every 
 
 # References
 
-* [FIX Latest](references/fix-latest.md) - FIX Latest, the FIX Trading Community's current FIX application layer, which changes by extension packs and which the schema models at extension pack 312 from its Orchestra file.
+* [FIX Latest](references/fix-latest.md) - FIX Latest, the FIX Trading Community's current FIX application layer, which changes by extension packs and which the schema models at extension pack 314 from its Orchestra file.
 * [The orchestrations repository](references/orchestrations-repository.md) - FIXTradingCommunity/orchestrations on GitHub, licensed under the Apache License 2.0, which publishes FIX Latest as `FIX Standard/OrchestraFIXLatest.xml` and which the upstream watch compares each week.
 * [FIX Orchestra 1.0](references/orchestra-1-0.md) - Orchestra 1.0, the FIX Trading Community's format for machine-readable rules of engagement, which FIX Latest's file follows and whose names the `fixr:` mappings use.
 
 # Explanations
 
 * [Why the schema holds FIX as records](explanations/elements-as-records.md) - Why the schema models each kind of FIX Latest element as a class and every element as a record, rather than describing the online specification's chapters as the earlier schema did.
-* [What the records leave out](explanations/what-the-records-leave-out.md) - Why the catalogue holds none of the 29,430 documentation elements of FIX's file, and how a test keeps FIX's descriptive text out of every file the project writes.
+* [What the records leave out](explanations/what-the-records-leave-out.md) - Why the catalogue holds none of the 21,677 documentation elements of FIX's file, and how a test keeps FIX's descriptive text out of every file the project writes.
 * [Rules beside the schema](explanations/rules-and-departures.md) - What `tests/fix_rules.py` checks that no JSON Schema can state, such as that each reference resolves and each message opens with the standard header, and where FIX Latest breaks a rule.
 * [Mappings](explanations/mappings.md) - How the schema maps to Orchestra 1.0's names under `fixr:` and to lmodel/fix-orchestra's classes, why it keeps no SSSOM set, and which test holds each mapping.
 
